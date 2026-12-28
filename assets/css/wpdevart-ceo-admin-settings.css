@@ -1,0 +1,1086 @@
+/*
+ * WpDevArt: Cancel & Edit Orders for WooCommerce
+ * Admin settings screen.
+ *
+ * Loaded only on the plugin's own screen; everything is scoped under the
+ * body class .wpdevart-ceo-admin so nothing can leak into other admin pages.
+ */
+
+body.wpdevart-ceo-admin {
+	--wpdevart-ceo-a-canvas: #f1f4f8;
+	--wpdevart-ceo-a-surface: #ffffff;
+	--wpdevart-ceo-a-surface-alt: #f8fafc;
+	--wpdevart-ceo-a-ink: #1e2430;
+	--wpdevart-ceo-a-text: #3f4854;
+	--wpdevart-ceo-a-muted: #6b7482;
+	--wpdevart-ceo-a-border: #dfe3ea;
+	--wpdevart-ceo-a-border-soft: #eceff4;
+	--wpdevart-ceo-a-accent: #e2401c;
+	--wpdevart-ceo-a-accent-hover: #c93211;
+	--wpdevart-ceo-a-accent-soft: #fdeae5;
+	--wpdevart-ceo-a-success: #0f834d;
+	--wpdevart-ceo-a-danger: #d63638;
+	--wpdevart-ceo-a-radius: 8px;
+	--wpdevart-ceo-a-radius-s: 5px;
+	--wpdevart-ceo-a-shadow: 0 1px 3px rgba(23, 43, 77, 0.1), 0 0 1px rgba(23, 43, 77, 0.25);
+	--wpdevart-ceo-a-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+
+/* Canvas ------------------------------------------------------------------ */
+
+body.wpdevart-ceo-admin #wpcontent {
+	background: var(--wpdevart-ceo-a-canvas);
+	min-height: calc(100vh - 32px);
+}
+
+body.wpdevart-ceo-admin #wpbody-content {
+	padding-bottom: 40px;
+}
+
+.wpdevart-ceo-a-wrap {
+	max-width: 1060px;
+	margin: 24px auto 0;
+	font-family: var(--wpdevart-ceo-a-font);
+	color: var(--wpdevart-ceo-a-text);
+}
+
+.wpdevart-ceo-a-wrap p {
+	color: inherit;
+}
+
+.wpdevart-ceo-a-wrap .notice {
+	margin: 0 0 16px;
+	border-radius: var(--wpdevart-ceo-a-radius-s);
+	box-shadow: var(--wpdevart-ceo-a-shadow);
+}
+
+.wpdevart-ceo-a-wrap a:focus {
+	box-shadow: none;
+	outline: none;
+}
+
+.wpdevart-ceo-a-wrap a:focus-visible {
+	outline: 2px solid var(--wpdevart-ceo-a-accent);
+	outline-offset: 2px;
+	border-radius: var(--wpdevart-ceo-a-radius-s);
+}
+
+/* Header band ------------------------------------------------------------- */
+
+.wpdevart-ceo-a-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	flex-wrap: wrap;
+	background: var(--wpdevart-ceo-a-surface);
+	border-radius: var(--wpdevart-ceo-a-radius);
+	box-shadow: var(--wpdevart-ceo-a-shadow);
+	padding: 18px 24px;
+	margin-bottom: 16px;
+}
+
+.wpdevart-ceo-a-header__brand {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+}
+
+.wpdevart-ceo-a-logo {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 42px;
+	height: 42px;
+	border-radius: 10px;
+	background: #000;
+	color: #fff;
+	flex-shrink: 0;
+}
+
+.wpdevart-ceo-a-logo svg {
+	width: 28px;
+	height: 28px;
+}
+
+.wpdevart-ceo-a-header__title {
+	display: flex;
+	align-items: baseline;
+	gap: 30px;
+	flex-wrap: wrap;
+}
+
+.wpdevart-ceo-a-wrap .wpdevart-ceo-a-header__title h2 {
+	font-family: var(--wpdevart-ceo-a-font);
+	font-size: 19px;
+	font-weight: 400;
+	color: #000000;
+	margin: 0;
+	padding: 0;
+	text-transform: uppercase;
+	line-height: 1.3;
+	letter-spacing: 0.5px;
+}
+
+.wpdevart-ceo-a-btn--premium {
+	padding: 7px 14px;
+	font-size: 12px;
+	border-radius: 999px;
+}
+
+.wpdevart-ceo-a-header__actions {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	align-items: center;
+	gap: 10px;
+}
+
+/* Small screens: the same gap on the right as WordPress leaves on the left. */
+@media (max-width: 782px) {
+	.wpdevart-ceo-a-wrap {
+		margin-right: 10px;
+	}
+}
+
+@media (max-width: 768px) {
+	.wpdevart-ceo-a-header__brand,
+	.wpdevart-ceo-a-header__title {
+		gap: 8px;
+	}
+
+	.wpdevart-ceo-a-wrap .wpdevart-ceo-a-header__title h2 {
+		font-size: 17px;
+	}
+}
+
+/* Buttons ----------------------------------------------------------------- */
+
+.wpdevart-ceo-a-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	font-family: var(--wpdevart-ceo-a-font);
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1;
+	padding: 10px 18px;
+	border-radius: var(--wpdevart-ceo-a-radius-s);
+	border: 1px solid transparent;
+	cursor: pointer;
+	text-decoration: none;
+	transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.wpdevart-ceo-a-btn--small {
+	padding: 7px 12px;
+	font-size: 12px;
+}
+
+.wpdevart-ceo-a-btn--primary {
+	background: var(--wpdevart-ceo-a-accent);
+	color: #fff;
+}
+
+.wpdevart-ceo-a-btn--primary:hover,
+.wpdevart-ceo-a-btn--primary:focus {
+	background: var(--wpdevart-ceo-a-accent-hover);
+	color: #fff;
+}
+
+.wpdevart-ceo-a-btn--primary:disabled {
+	background: var(--wpdevart-ceo-a-border);
+	color: var(--wpdevart-ceo-a-muted);
+	cursor: default;
+}
+
+.wpdevart-ceo-a-btn--primary.is-saved {
+	background: var(--wpdevart-ceo-a-success);
+	color: #fff;
+}
+
+.wpdevart-ceo-a-btn--primary.is-error {
+	background: var(--wpdevart-ceo-a-danger);
+	color: #fff;
+}
+
+.wpdevart-ceo-a-btn--ghost {
+	background: transparent;
+	color: var(--wpdevart-ceo-a-muted);
+	border-color: var(--wpdevart-ceo-a-border);
+}
+
+.wpdevart-ceo-a-btn--ghost:hover,
+.wpdevart-ceo-a-btn--ghost:focus {
+	color: var(--wpdevart-ceo-a-ink);
+	border-color: var(--wpdevart-ceo-a-muted);
+	background: var(--wpdevart-ceo-a-surface-alt);
+}
+
+.wpdevart-ceo-a-btn:focus-visible {
+	outline: 2px solid var(--wpdevart-ceo-a-accent);
+	outline-offset: 2px;
+}
+
+/* Tabs -------------------------------------------------------------------- */
+
+.wpdevart-ceo-a-tabs {
+	display: flex;
+	gap: 4px;
+	padding: 0 8px;
+	margin-bottom: 0;
+	overflow-x: auto;
+}
+
+.wpdevart-ceo-a-tabs a {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	padding: 12px 16px;
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--wpdevart-ceo-a-muted);
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.wpdevart-ceo-a-tabs a::after {
+	content: "";
+	position: absolute;
+	inset-inline: 12px;
+	bottom: 4px;
+	height: 2px;
+	border-radius: 2px;
+	background: var(--wpdevart-ceo-a-accent);
+	transform: scaleX(0);
+	transition: transform 0.2s ease;
+}
+
+.wpdevart-ceo-a-tabs a:hover,
+.wpdevart-ceo-a-tabs a:focus,
+.wpdevart-ceo-a-tabs a.is-active {
+	color: var(--wpdevart-ceo-a-ink);
+}
+
+.wpdevart-ceo-a-tabs a:hover::after {
+	transform: scaleX(0.6);
+}
+
+.wpdevart-ceo-a-tabs a.is-active::after {
+	transform: scaleX(1);
+}
+
+.wpdevart-ceo-a-tabs a:focus-visible {
+	outline: 2px solid var(--wpdevart-ceo-a-accent);
+	outline-offset: -2px;
+	border-radius: var(--wpdevart-ceo-a-radius-s);
+}
+
+/* Card + sections --------------------------------------------------------- */
+
+.wpdevart-ceo-a-card {
+	background: var(--wpdevart-ceo-a-surface);
+	border-radius: var(--wpdevart-ceo-a-radius);
+	box-shadow: var(--wpdevart-ceo-a-shadow);
+}
+
+.wpdevart-ceo-a-card--form {
+	display: flex;
+	flex-direction: column;
+}
+
+.wpdevart-ceo-a-section {
+	padding: 24px 28px 8px;
+	border-bottom: 1px solid var(--wpdevart-ceo-a-border-soft);
+}
+
+.wpdevart-ceo-a-section:last-of-type {
+	border-bottom: 0;
+}
+
+.wpdevart-ceo-a-section__title {
+	font-family: var(--wpdevart-ceo-a-font);
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--wpdevart-ceo-a-muted);
+	margin: 0 0 18px;
+	padding: 0;
+}
+
+/* Field rows -------------------------------------------------------------- */
+
+.wpdevart-ceo-a-field {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 32px;
+	padding: 0 0 22px;
+	transition: opacity 0.15s ease;
+}
+
+.wpdevart-ceo-a-field__desc {
+	max-width: 55%;
+}
+
+.wpdevart-ceo-a-field__desc label {
+	display: block;
+	font-size: 13.5px;
+	font-weight: 600;
+	color: var(--wpdevart-ceo-a-ink);
+	margin-bottom: 3px;
+	cursor: pointer;
+}
+
+.wpdevart-ceo-a-field__desc p {
+	font-size: 12.5px;
+	line-height: 1.5;
+	color: var(--wpdevart-ceo-a-muted);
+	margin: 0;
+}
+
+.wpdevart-ceo-a-field__control {
+	flex-shrink: 0;
+	width: 300px;
+	max-width: 45%;
+	display: flex;
+	justify-content: flex-end;
+	align-items: flex-start;
+}
+
+.wpdevart-ceo-a-field.is-disabled {
+	opacity: 0.4;
+	pointer-events: none;
+}
+
+.wpdevart-ceo-a-field.is-hidden {
+	display: none !important;
+}
+
+/* Controls ---------------------------------------------------------------- */
+
+.wpdevart-ceo-a-wrap input[type="text"],
+.wpdevart-ceo-a-wrap input[type="number"],
+.wpdevart-ceo-a-wrap select {
+	width: 100%;
+	max-width: 300px;
+	font-family: var(--wpdevart-ceo-a-font);
+	font-size: 13px;
+	color: var(--wpdevart-ceo-a-ink);
+	background: var(--wpdevart-ceo-a-surface);
+	border: 1px solid var(--wpdevart-ceo-a-border);
+	border-radius: var(--wpdevart-ceo-a-radius-s);
+	box-shadow: 0 1px 2px rgba(23, 43, 77, 0.05);
+	padding: 7px 10px;
+	line-height: 1.4;
+	min-height: 0;
+}
+
+.wpdevart-ceo-a-wrap input[type="number"] {
+	max-width: 110px;
+}
+
+.wpdevart-ceo-a-wrap input[type="text"]:focus,
+.wpdevart-ceo-a-wrap input[type="number"]:focus,
+.wpdevart-ceo-a-wrap select:focus {
+	border-color: var(--wpdevart-ceo-a-accent);
+	box-shadow: 0 0 0 1px var(--wpdevart-ceo-a-accent);
+	outline: none;
+}
+
+.wpdevart-ceo-a-wrap select {
+	appearance: none;
+	-webkit-appearance: none;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7482' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+	background-repeat: no-repeat;
+	background-position: right 10px center;
+	background-size: 14px 14px;
+	padding-right: 34px;
+	cursor: pointer;
+}
+
+.wpdevart-ceo-a-wrap select:hover {
+	border-color: var(--wpdevart-ceo-a-muted);
+}
+
+/* Toggle switch (real checkbox underneath — accessible, no JS). */
+.wpdevart-ceo-a-toggle {
+	position: relative;
+	display: inline-block;
+	width: 40px;
+	height: 22px;
+	flex-shrink: 0;
+}
+
+.wpdevart-ceo-a-toggle input {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	opacity: 0;
+	cursor: pointer;
+}
+
+.wpdevart-ceo-a-toggle__track {
+	position: absolute;
+	inset: 0;
+	border-radius: 999px;
+	background: #ccd3dd;
+	transition: background 0.2s ease;
+	pointer-events: none;
+}
+
+.wpdevart-ceo-a-toggle__track::after {
+	content: "";
+	position: absolute;
+	top: 2px;
+	inset-inline-start: 2px;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+	transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.wpdevart-ceo-a-toggle input:checked + .wpdevart-ceo-a-toggle__track {
+	background: var(--wpdevart-ceo-a-accent);
+}
+
+.wpdevart-ceo-a-toggle input:checked + .wpdevart-ceo-a-toggle__track::after {
+	transform: translateX(18px);
+}
+
+.wpdevart-ceo-a-toggle input:focus-visible + .wpdevart-ceo-a-toggle__track {
+	box-shadow: 0 0 0 2px var(--wpdevart-ceo-a-surface), 0 0 0 4px var(--wpdevart-ceo-a-accent);
+}
+
+/* wp-color-picker inside our rows. */
+.wpdevart-ceo-a-field__control .wp-picker-container {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+}
+
+/* Sticky save bar --------------------------------------------------------- */
+
+.wpdevart-ceo-a-savebar {
+	position: sticky;
+	bottom: 0;
+	z-index: 5;
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 14px;
+	background: var(--wpdevart-ceo-a-surface-alt);
+	border-top: 1px solid var(--wpdevart-ceo-a-border-soft);
+	border-radius: 0 0 var(--wpdevart-ceo-a-radius) var(--wpdevart-ceo-a-radius);
+	padding: 14px 28px;
+}
+
+.wpdevart-ceo-a-savebar__status {
+	font-size: 12.5px;
+	color: var(--wpdevart-ceo-a-muted);
+}
+
+.wpdevart-ceo-a-savebar__status.is-success {
+	color: var(--wpdevart-ceo-a-success);
+	font-weight: 600;
+}
+
+.wpdevart-ceo-a-savebar__status.is-error {
+	color: var(--wpdevart-ceo-a-danger);
+	font-weight: 600;
+}
+
+/* Help / info cards ------------------------------------------------------- */
+
+.wpdevart-ceo-a-help,
+.wpdevart-ceo-a-premium {
+	margin-top: 16px;
+	padding: 24px 28px;
+}
+
+.wpdevart-ceo-a-wrap .wpdevart-ceo-a-help h2,
+.wpdevart-ceo-a-wrap .wpdevart-ceo-a-premium h2 {
+	font-family: var(--wpdevart-ceo-a-font);
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--wpdevart-ceo-a-ink);
+	margin: 0 0 6px;
+	padding: 0;
+}
+
+.wpdevart-ceo-a-wrap .wpdevart-ceo-a-help h2.wpdevart-ceo-a-help__subtitle {
+	margin-top: 22px;
+}
+
+.wpdevart-ceo-a-help > p,
+.wpdevart-ceo-a-premium > p {
+	font-size: 12.5px;
+	color: var(--wpdevart-ceo-a-muted);
+	margin: 0 0 16px;
+}
+
+.wpdevart-ceo-a-help ul {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin: 0;
+}
+
+.wpdevart-ceo-a-help li {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+	margin: 0;
+	font-size: 12.5px;
+	color: var(--wpdevart-ceo-a-muted);
+}
+
+/* Status rows */
+
+.wpdevart-ceo-a-status__list.wpdevart-ceo-a-status__list {
+	gap: 8px;
+}
+
+.wpdevart-ceo-a-status__row {
+	display: grid;
+	grid-template-columns: 10px 200px 1fr;
+	align-items: baseline;
+	gap: 12px;
+}
+
+.wpdevart-ceo-a-status__dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--wpdevart-ceo-a-success);
+	position: relative;
+	top: -1px;
+}
+
+.wpdevart-ceo-a-status__row.is-warn .wpdevart-ceo-a-status__dot {
+	background: #dba617;
+}
+
+.wpdevart-ceo-a-status__label {
+	color: var(--wpdevart-ceo-a-ink);
+	font-weight: 600;
+}
+
+.wpdevart-ceo-a-status__value a {
+	color: var(--wpdevart-ceo-a-accent);
+	text-decoration: none;
+}
+
+.wpdevart-ceo-a-status__value a:hover {
+	text-decoration: underline;
+}
+
+.wpdevart-ceo-a-status__actions {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 18px 0 0 !important;
+}
+
+@media (max-width: 600px) {
+	.wpdevart-ceo-a-status__row {
+		grid-template-columns: 10px 1fr;
+	}
+
+	.wpdevart-ceo-a-status__value {
+		grid-column: 2;
+	}
+}
+
+.wpdevart-ceo-a-chip {
+	display: inline-flex;
+	align-items: stretch;
+	border: 1px solid var(--wpdevart-ceo-a-border);
+	border-radius: var(--wpdevart-ceo-a-radius-s);
+	overflow: hidden;
+	font-size: 12px;
+}
+
+.wpdevart-ceo-a-chip code,
+.wpdevart-ceo-a-help p code {
+	background: var(--wpdevart-ceo-a-surface-alt);
+	color: var(--wpdevart-ceo-a-ink);
+	padding: 5px 10px;
+	font-size: 12px;
+}
+
+.wpdevart-ceo-a-help p code {
+	padding: 2px 6px;
+	border-radius: 3px;
+}
+
+.wpdevart-ceo-a-copy {
+	border: 0;
+	border-inline-start: 1px solid var(--wpdevart-ceo-a-border);
+	background: var(--wpdevart-ceo-a-border-soft);
+	color: var(--wpdevart-ceo-a-muted);
+	font-family: var(--wpdevart-ceo-a-font);
+	font-size: 11px;
+	font-weight: 600;
+	padding: 0 10px;
+	cursor: pointer;
+	transition: background 0.15s ease, color 0.15s ease;
+}
+
+.wpdevart-ceo-a-copy:hover {
+	background: var(--wpdevart-ceo-a-accent-soft);
+	color: var(--wpdevart-ceo-a-accent);
+}
+
+.wpdevart-ceo-a-copy.is-copied {
+	background: var(--wpdevart-ceo-a-success);
+	color: #fff;
+}
+
+/* Premium overview -------------------------------------------------------- */
+
+.wpdevart-ceo-a-premium__list {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px 28px;
+	margin: 18px 0 24px;
+	padding: 0;
+	list-style: none;
+}
+
+.wpdevart-ceo-a-premium__list li {
+	margin: 0;
+	font-size: 12.5px;
+	line-height: 1.5;
+	color: var(--wpdevart-ceo-a-muted);
+}
+
+.wpdevart-ceo-a-premium__list strong {
+	display: block;
+	font-size: 13.5px;
+	color: var(--wpdevart-ceo-a-ink);
+	margin-bottom: 2px;
+}
+
+/* Responsive -------------------------------------------------------------- */
+
+@media (max-width: 960px) {
+	.wpdevart-ceo-a-field {
+		flex-direction: column;
+		gap: 10px;
+	}
+
+	.wpdevart-ceo-a-field__desc {
+		max-width: none;
+	}
+
+	.wpdevart-ceo-a-field__control {
+		width: 100%;
+		max-width: none;
+		justify-content: flex-start;
+	}
+
+	.wpdevart-ceo-a-field__control .wp-picker-container {
+		align-items: flex-start;
+	}
+
+	.wpdevart-ceo-a-field--toggle {
+		flex-direction: row;
+		align-items: center;
+	}
+
+	.wpdevart-ceo-a-field--toggle .wpdevart-ceo-a-field__control {
+		width: auto;
+	}
+
+	.wpdevart-ceo-a-premium__list {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 600px) {
+	.wpdevart-ceo-a-section {
+		padding: 20px 18px 6px;
+	}
+
+	.wpdevart-ceo-a-savebar,
+	.wpdevart-ceo-a-help,
+	.wpdevart-ceo-a-premium {
+		padding-inline: 18px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wpdevart-ceo-a-tabs a::after,
+	.wpdevart-ceo-a-toggle__track,
+	.wpdevart-ceo-a-toggle__track::after,
+	.wpdevart-ceo-a-field,
+	.wpdevart-ceo-a-btn {
+		transition: none;
+	}
+}
+
+
+/* Multicheck: two-column grid of styled checkbox labels. */
+/* The title of a checkbox group names the group; it is not clickable. */
+.wpdevart-ceo-a-field--multicheck .wpdevart-ceo-a-field__desc label {
+	cursor: default;
+}
+
+.wpdevart-ceo-a-multicheck {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 8px 16px;
+	width: 300px;
+	max-width: 100%;
+}
+
+.wpdevart-ceo-a-multicheck label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 12.5px;
+	color: var(--wpdevart-ceo-a-text);
+	cursor: pointer;
+}
+
+/* Fully custom checkbox: WP core draws its check as an oversized ::before
+ * glyph and resizes checkboxes on mobile, which breaks half-styled boxes —
+ * so we opt out of the native rendering entirely. */
+.wpdevart-ceo-a-multicheck input[type="checkbox"] {
+	appearance: none;
+	-webkit-appearance: none;
+	margin: 0;
+	width: 16px;
+	height: 16px;
+	min-width: 16px;
+	min-height: 16px;
+	flex-shrink: 0;
+	border: 1px solid var(--wpdevart-ceo-a-border);
+	border-radius: 4px;
+	background: var(--wpdevart-ceo-a-surface);
+	box-shadow: 0 1px 2px rgba(23, 43, 77, 0.05);
+	display: inline-grid;
+	place-content: center;
+	cursor: pointer;
+	transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.wpdevart-ceo-a-multicheck input[type="checkbox"]::before {
+	content: "";
+	width: 9px;
+	height: 9px;
+	margin: 0;
+	background: #fff;
+	clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+	transform: scale(0);
+	transition: transform 0.12s ease;
+}
+
+.wpdevart-ceo-a-multicheck input[type="checkbox"]:checked {
+	background: var(--wpdevart-ceo-a-accent);
+	border-color: var(--wpdevart-ceo-a-accent);
+}
+
+.wpdevart-ceo-a-multicheck input[type="checkbox"]:checked::before {
+	content: "";
+	transform: scale(1);
+}
+
+.wpdevart-ceo-a-multicheck input[type="checkbox"]:focus-visible {
+	outline: 2px solid var(--wpdevart-ceo-a-accent);
+	outline-offset: 2px;
+}
+
+/* Action buttons inside status cards (e.g. "Regenerate feed"). */
+.wpdevart-ceo-a-run-action__status {
+	font-size: 12.5px;
+	color: var(--wpdevart-ceo-a-muted);
+}
+
+.wpdevart-ceo-a-run-action__status.is-success {
+	color: var(--wpdevart-ceo-a-success);
+}
+
+.wpdevart-ceo-a-run-action__status.is-error {
+	color: var(--wpdevart-ceo-a-danger);
+}
+
+/* Code values inside status rows. */
+.wpdevart-ceo-a-status__value code {
+	font-size: 12px;
+	background: var(--wpdevart-ceo-a-surface-alt);
+	padding: 2px 6px;
+	border-radius: 4px;
+}
+
+/* Numbered steps in help cards, e.g. "Button missing?" on the Buttons &
+ * Display tab (help-card list items are flex rows by default, which would
+ * hide the step numbers). */
+.wpdevart-ceo-steps {
+	margin: 12px 0 18px;
+	padding-inline-start: 22px;
+	list-style: decimal;
+	font-size: 12.5px;
+	line-height: 1.55;
+	color: var(--wpdevart-ceo-a-text);
+}
+
+.wpdevart-ceo-a-help .wpdevart-ceo-steps li {
+	display: list-item;
+	margin: 0;
+	padding-inline-start: 4px;
+}
+
+.wpdevart-ceo-a-help .wpdevart-ceo-steps li + li {
+	margin-top: 8px;
+}
+
+/* Right-to-left languages: the toggle knob slides to the left, and the
+   select arrow sits on the left. */
+.rtl .wpdevart-ceo-a-toggle input:checked + .wpdevart-ceo-a-toggle__track::after {
+	transform: translateX(-18px);
+}
+
+.rtl .wpdevart-ceo-a-wrap select {
+	background-position: left 10px center;
+	padding-right: 10px;
+	padding-left: 34px;
+}
+
+/* Textareas: same look as the text inputs (form intro, messages). -------- */
+
+.wpdevart-ceo-a-wrap textarea {
+	width: 100%;
+	max-width: 300px;
+	font-family: var(--wpdevart-ceo-a-font);
+	font-size: 13px;
+	color: var(--wpdevart-ceo-a-ink);
+	background: var(--wpdevart-ceo-a-surface);
+	border: 1px solid var(--wpdevart-ceo-a-border);
+	border-radius: var(--wpdevart-ceo-a-radius-s);
+	box-shadow: 0 1px 2px rgba(23, 43, 77, 0.05);
+	padding: 7px 10px;
+	line-height: 1.5;
+}
+
+.wpdevart-ceo-a-wrap textarea:focus {
+	border-color: var(--wpdevart-ceo-a-accent);
+	box-shadow: 0 0 0 1px var(--wpdevart-ceo-a-accent);
+	outline: none;
+}
+
+/* Category picker (product_cats): WooCommerce's selectWoo box. ----------- */
+
+.wpdevart-ceo-a-wrap select[multiple] {
+	background-image: none;
+	padding-right: 10px;
+	height: auto;
+	min-height: 80px;
+}
+
+.rtl .wpdevart-ceo-a-wrap select[multiple] {
+	padding-left: 10px;
+}
+
+.wpdevart-ceo-a-field__control .select2-container {
+	width: 100% !important;
+	max-width: 300px;
+	font-family: var(--wpdevart-ceo-a-font);
+	font-size: 13px;
+}
+
+.wpdevart-ceo-a-field__control .select2-container--default .select2-selection--multiple {
+	min-height: 34px;
+	border: 1px solid var(--wpdevart-ceo-a-border);
+	border-radius: var(--wpdevart-ceo-a-radius-s);
+	box-shadow: 0 1px 2px rgba(23, 43, 77, 0.05);
+	background: var(--wpdevart-ceo-a-surface);
+}
+
+.wpdevart-ceo-a-field__control .select2-container--default.select2-container--focus .select2-selection--multiple {
+	border-color: var(--wpdevart-ceo-a-accent);
+	box-shadow: 0 0 0 1px var(--wpdevart-ceo-a-accent);
+}
+
+.wpdevart-ceo-a-field__control .select2-container--default .select2-selection--multiple .select2-selection__choice {
+	background: var(--wpdevart-ceo-a-accent-soft);
+	border-color: var(--wpdevart-ceo-a-accent-soft);
+	color: var(--wpdevart-ceo-a-ink);
+	border-radius: 3px;
+}
+
+.wpdevart-ceo-a-field__control .select2-container .select2-search--inline .select2-search__field {
+	min-height: 0;
+	box-shadow: none;
+	border: 0;
+	padding: 0;
+	margin-top: 5px;
+}
+
+/* Page picker and color picker share the control width. */
+.wpdevart-ceo-a-field--page select {
+	max-width: 300px;
+}
+
+/* Getting-started checklist (General tab). -------------------------------- */
+
+.wpdevart-ceo-a-checklist .wpdevart-ceo-a-status__row {
+	grid-template-columns: 10px minmax(0, 1fr) auto;
+}
+
+.wpdevart-ceo-a-checklist .wpdevart-ceo-a-status__row.is-ok .wpdevart-ceo-a-status__label {
+	color: var(--wpdevart-ceo-a-muted);
+	font-weight: 400;
+	text-decoration: line-through;
+	text-decoration-color: var(--wpdevart-ceo-a-border);
+}
+
+.wpdevart-ceo-a-checklist .wpdevart-ceo-a-status__value {
+	text-align: end;
+	white-space: nowrap;
+}
+
+.wpdevart-ceo-a-checklist .wpdevart-ceo-a-status__value a + a {
+	margin-inline-start: 10px;
+}
+
+/* Above the form while steps are left: under the tabs, like the form card. */
+.wpdevart-ceo-a-checklist--first {
+	margin: 0 0 16px;
+}
+
+.wpdevart-ceo-a-checklist__progress {
+	font-size: 12px;
+	font-weight: 600;
+	color: var(--wpdevart-ceo-a-muted);
+}
+
+@media (max-width: 600px) {
+	.wpdevart-ceo-a-checklist .wpdevart-ceo-a-status__row {
+		grid-template-columns: 10px 1fr;
+	}
+
+	.wpdevart-ceo-a-checklist .wpdevart-ceo-a-status__value {
+		text-align: start;
+	}
+}
+
+/* Placeholder chips and template paths in the help card. */
+.wpdevart-ceo-a-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 16px;
+}
+
+/* Cancel & Edit Orders: custom controls ------------------------------------ */
+
+.wpdevart-ceo-a-field--wide {
+	flex-direction: column;
+	gap: 10px;
+}
+
+.wpdevart-ceo-a-field--wide .wpdevart-ceo-a-field__desc {
+	max-width: 100%;
+}
+
+.wpdevart-ceo-a-field--wide .wpdevart-ceo-a-field__control {
+	width: 100%;
+	max-width: 100%;
+	justify-content: flex-start;
+}
+
+/* Duration: a number and a unit side by side. */
+
+.wpdevart-ceo-a-duration {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.wpdevart-ceo-a-wrap .wpdevart-ceo-a-duration input[type="number"] {
+	width: 90px;
+	max-width: 90px;
+}
+
+.wpdevart-ceo-a-wrap .wpdevart-ceo-a-duration select {
+	width: auto;
+	min-width: 120px;
+}
+
+/* Messages */
+
+.wpdevart-ceo-a-wrap input.wpdevart-ceo-a-message {
+	max-width: 300px;
+}
+
+.wpdevart-ceo-a-placeholders {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 8px 18px;
+}
+
+.wpdevart-ceo-a-placeholders li {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-size: 12.5px;
+	color: var(--wpdevart-ceo-a-muted);
+	margin: 0 !important;
+	padding: 0 !important;
+	border: 0 !important;
+}
+
+/* 30-day summary (General tab). */
+
+.wpdevart-ceo-a-help ul.wpdevart-ceo-a-summary__tiles {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	gap: 10px;
+}
+
+.wpdevart-ceo-a-help .wpdevart-ceo-a-summary__tiles li {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 4px;
+	margin: 0 !important;
+	padding: 12px 14px !important;
+	border: 1px solid var(--wpdevart-ceo-a-border) !important;
+	border-radius: var(--wpdevart-ceo-a-radius);
+	background: #fff;
+}
+
+.wpdevart-ceo-a-summary__value {
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.2;
+	color: var(--wpdevart-ceo-a-text);
+	font-variant-numeric: tabular-nums;
+}
+
+.wpdevart-ceo-a-summary__label {
+	font-size: 12.5px;
+	color: var(--wpdevart-ceo-a-muted);
+}
+
+.wpdevart-ceo-a-wrap .wpdevart-ceo-a-summary__note {
+	margin-top: 10px;
+	font-size: 12.5px;
+	color: var(--wpdevart-ceo-a-muted);
+}

@@ -1,0 +1,2987 @@
+# Copyright (C) 2026 wpdevart
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WpDevArt: Cancel & Edit Orders for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wpdevart-cancel-edit-orders-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-15T11:44:24+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wpdevart-cancel-edit-orders-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: wpdevart-cancel-edit-orders-for-woocommerce.php
+#: includes/class-wpdevart-ceo-privacy.php:148
+msgid "WpDevArt: Cancel & Edit Orders for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wpdevart-cancel-edit-orders-for-woocommerce.php
+msgid "https://wpdevart.com/woocommerce-order-cancel-edit-plugin"
+msgstr ""
+
+#. Description of the plugin
+#: wpdevart-cancel-edit-orders-for-woocommerce.php
+msgid "Let customers cancel or change their own orders for a set time after checkout: whole orders or single items, addresses, sizes and quantities, with refunds and pay-the-difference links handled for you."
+msgstr ""
+
+#. Author of the plugin
+#: wpdevart-cancel-edit-orders-for-woocommerce.php
+msgid "wpdevart"
+msgstr ""
+
+#. Author URI of the plugin
+#: wpdevart-cancel-edit-orders-for-woocommerce.php
+msgid "https://wpdevart.com/"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:79
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:84
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:33
+msgid "Changes"
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:132
+#, php-format
+msgid "Pays for #%s"
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:132
+msgid "Difference order"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:137
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:595
+msgid "Cancel request"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:137
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:595
+msgid "Change request"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:154
+msgid "Difference authorised: capture it"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:154
+msgid "Difference unpaid"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:156
+msgid "Difference payment clearing"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:161
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:270
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:682
+#: includes/emails/class-wpdevart-ceo-email-admin-manual-refund.php:22
+#: includes/emails/class-wpdevart-ceo-email-admin-manual-refund.php:43
+msgid "Manual refund needed"
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:188
+#, php-format
+msgid "Approving refunds %s automatically."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:188
+#, php-format
+msgid "Approving refunds %s through the payment method."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:193
+#, php-format
+msgid "Approving: refund %s by hand."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:193
+#, php-format
+msgid "Approving records a refund of %s that you pay back by hand."
+msgstr ""
+
+#. translators: 1: amount refunded through the payment method, 2: amount the store pays back by hand.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:197
+#, php-format
+msgid "Approving refunds %1$s automatically; refund %2$s by hand."
+msgstr ""
+
+#. translators: 1: amount refunded through the payment method, 2: amount the store pays back by hand.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:197
+#, php-format
+msgid "Approving refunds %1$s through the payment method and records %2$s that you pay back by hand."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:250
+msgid "Open · until release"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:253
+msgid "Open · until paid"
+msgstr ""
+
+#. translators: %s: time left, such as "23 min".
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:257
+#, php-format
+msgid "Open · %s"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:267
+msgid "All changes"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:268
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:631
+msgid "Customer can still change"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:269
+msgid "Waiting for my decision"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:291
+msgid "Filter by changes"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:531
+#: includes/admin/class-wpdevart-ceo-settings.php:1011
+msgid "Cancel & Edit Orders"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:564
+msgid "Available once the order is created."
+msgstr ""
+
+#. translators: %s: linked order number with a link.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:575
+#, php-format
+msgid "The customer pays this order for a change to order %s. Ship its items together with that order."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:579
+msgid "A difference order of a change."
+msgstr ""
+
+#. translators: %s: reason.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:604
+#: includes/class-wpdevart-ceo-privacy.php:67
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:67
+#: includes/emails/class-wpdevart-ceo-email-order-cancelled.php:73
+#: includes/emails/class-wpdevart-ceo-email-request-received.php:67
+#, php-format
+msgid "Reason: %s"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:619
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:235
+msgid "The customer's personal data was erased, so this address change can only be declined."
+msgstr ""
+
+#. translators: %s: new address.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:622
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:76
+#: includes/emails/class-wpdevart-ceo-email-request-received.php:72
+#, php-format
+msgid "New address: %s"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:623
+msgid "Shipping and tax are not recalculated when you approve it."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:627
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:179
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:247
+msgid "Approve"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:628
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:249
+msgid "Decline…"
+msgstr ""
+
+#. translators: %s: release date.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:639
+#, php-format
+msgid "The customer can cancel this pre-order until it is released on %s."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:640
+msgid "The customer can cancel this pre-order until it is released."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:642
+msgid "Waiting for payment: the customer can cancel it until it is paid."
+msgstr ""
+
+#. translators: 1: time left, 2: date and time.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:646
+#, php-format
+msgid "%1$s left (until %2$s). Pack this order after that time."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:667
+msgid "The time to change has ended."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:668
+msgid "Closed: the order has shipped."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:669
+msgid "Customers cannot change orders in this status."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:670
+msgid "Changes were closed early."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:676
+msgid "Customers cannot change this order."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:684
+#, php-format
+msgid "Pay %s back to the customer: the payment method could not refund it."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:685
+msgid "I refunded it"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:693
+msgid "Difference orders"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:705
+msgid "Copy pay link"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:706
+msgid "Cancel it"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:719
+msgid "Close changes now"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:720
+msgid "Give 24 hours more"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:722
+msgid "Reopen for 24 hours"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:726
+msgid "Release for packing"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:742
+msgid "Copy the customer's change link"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:749
+msgid "Cancel this order? No payment was taken, so nothing is refunded. This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:749
+msgid "Cancel this order and refund the customer? This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:750
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:215
+#: templates/change-order.php:477
+msgid "Cancel the order"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:750
+msgid "Cancel and refund the order"
+msgstr ""
+
+#. translators: 1: the customer's request, 2: order status, such as "Processing".
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:772
+#, php-format
+msgid "The customer asks: “%1$s” Make the change on the order screen, then Approve: the order moves back to %2$s and the customer is told. Decline sends them your message."
+msgstr ""
+
+#. translators: %s: order status, such as "Processing".
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:782
+#, php-format
+msgid "The customer asked for a change, but their words were erased with their personal data. Approve moves the order back to %s; Decline sends them your message."
+msgstr ""
+
+#. translators: %s: order status, such as "Processing".
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:789
+#, php-format
+msgid "Set by hand on the order screen. Approve cancels the order; Decline moves it back to %s."
+msgstr ""
+
+#. translators: %s: order status, such as "Processing".
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:791
+#, php-format
+msgid "Set by hand on the order screen: there is no change to apply. Approve or Decline moves the order back to %s."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:804
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:274
+#: includes/admin/class-wpdevart-ceo-settings.php:357
+#: includes/admin/class-wpdevart-ceo-settings.php:373
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:810
+#: includes/class-wpdevart-ceo-frontend.php:191
+#: includes/class-wpdevart-ceo-frontend.php:1139
+msgid "This order could not be found."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:841
+msgid "Request approved."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:846
+msgid "Request declined. The customer was told."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:851
+msgid "Changes closed for this order."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:876
+msgid "The customer was given 24 hours more to change the order."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:878
+msgid "The customer has 24 hours more to change the order."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:882
+msgid "The change link in earlier emails keeps its old end time: send the customer a new one with \"Copy the customer's change link\"."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:888
+msgid "The order moved to Processing."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:888
+msgid "The order is not on hold."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:893
+msgid "Marked as refunded by hand."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:895
+msgid "Marked as refunded."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:899
+msgid "This difference order cannot be cancelled."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:902
+msgid "Cancelled by a shop manager: the change it paid for was not made."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:904
+msgid "Difference order cancelled."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:923
+#, php-format
+msgid "Order cancelled. Please refund %s to the customer by hand."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:927
+msgid "Order cancelled. No payment was taken, so nothing was refunded."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:931
+msgid "Order cancelled. Nothing was left to refund."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:935
+#, php-format
+msgid "Order cancelled and %s refunded."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:938
+#: includes/class-wpdevart-ceo-frontend.php:1349
+msgid "Unknown action."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-admin-orders.php:959
+#: includes/admin/class-wpdevart-ceo-settings.php:149
+msgid "Copied"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-product-fields.php:40
+msgid "No changes after ordering"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-product-fields.php:41
+msgid "Customers cannot swap this product or change its quantity in a placed order (made to order, personalised)."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-product-fields.php:49
+msgid "No cancellation"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-product-fields.php:50
+msgid "Orders with this product cannot be cancelled online (final sale)."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:97
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:105
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:150
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:151
+msgid "Requests"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:135
+#: includes/admin/class-wpdevart-ceo-settings.php:967
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:168
+msgid "No requests waiting"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:169
+msgid "When a customer asks to cancel a paid order, or to move it to an address with a different shipping cost or tax, the request appears here for you to approve or decline."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:176
+msgid "Bulk action"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:178
+msgid "Bulk actions"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:180
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:252
+msgid "Decline"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:182
+msgid "Apply"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:188
+msgid "Select all"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:189
+#: assets/js/wpdevart-ceo-block-editor.js:37
+msgid "Order"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:190
+msgid "Request"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:191
+msgid "Details"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:192
+msgid "Asked"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:193
+msgid "Decision"
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:209
+#, php-format
+msgid "Select order %s"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:215
+msgid "Change the order"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:215
+msgid "Change the address"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:238
+msgid "Shipping and tax are not recalculated."
+msgstr ""
+
+#. translators: %s: time span, such as "5 mins".
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:241
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:250
+msgid "Message to the customer (optional)"
+msgstr ""
+
+#. translators: 1: order number, 2: error message.
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:294
+#, php-format
+msgid "Order #%1$s: %2$s"
+msgstr ""
+
+#. translators: %s: number of requests.
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:307
+#, php-format
+msgid "%s request approved."
+msgid_plural "%s requests approved."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of requests.
+#: includes/admin/class-wpdevart-ceo-requests-screen.php:309
+#, php-format
+msgid "%s request declined."
+msgid_plural "%s requests declined."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-wpdevart-ceo-settings-fields.php:57
+msgid "minutes"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-fields.php:58
+msgid "hours"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-fields.php:59
+msgid "days"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-fields.php:80
+msgid "Unit"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:31
+msgid "General"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:32
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:49
+msgid "Cancellation"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:34
+msgid "Products"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:35
+msgid "Display"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:36
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:77
+msgid "Messages"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:37
+msgid "Tools"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:38
+msgid "Premium"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:50
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:263
+msgid "Reasons"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:54
+msgid "Pre-orders (WpDevArt Pre-Orders)"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:59
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:60
+msgid "Time to change or cancel"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:61
+msgid "Packing"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:65
+msgid "What customers can change"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:66
+msgid "Paying the difference"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:69
+msgid "Products that can't be changed or cancelled"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:72
+msgid "Where customers find the buttons"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:73
+msgid "Order notes"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:76
+msgid "Buttons"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:80
+msgid "Data"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:126
+msgid "Bold, italics and links are allowed."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:133
+msgid "Cancelling a pre-order"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:134
+msgid "Paid pre-orders wait as \"Pre-Ordered\" until their release. Customers can change them in the normal time; after it, they can still cancel the whole order until the release date."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:137
+msgid "Until the release, as a request to approve"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:138
+msgid "Until the release, cancel and refund at once"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:139
+msgid "Only in the normal time to change"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:146
+msgid "Lock pre-ordered items"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:147
+msgid "Customers cannot change the option or quantity of a pre-ordered item, or cancel it on its own: Pre-Orders manages its stock and release. They can still cancel the whole order."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:167
+msgid "Show the Change and Cancel buttons to"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:168
+msgid "In test mode only you and other shop managers see the buttons, on your own orders. Place a test order, try a change and a cancellation, then switch to everyone."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:171
+msgid "Shop managers only (test mode)"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:172
+msgid "Every customer (live)"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:178
+msgid "Time to change an order"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:179
+msgid "Counted from the moment the order is paid (or placed, for orders paid later), as a rolling period in your store time zone: 24 hours always means 24 hours. From 5 minutes to 30 days."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:185
+msgid "Same time for cancellations"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:186
+msgid "Turn off to give cancellations their own time, for example a shorter one."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:192
+msgid "Time to cancel an order"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:193
+msgid "Counted the same way as the time to change."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:200
+msgid "Order statuses customers can change"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:201
+msgid "Changes stop at once when an order is completed, gets a tracking number, is marked as shipped by WooCommerce, or gets a shipping label, even inside the time above."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:208
+msgid "Hold paid orders while changes are open"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:209
+msgid "New paid orders wait in the status \"Open for changes\" instead of Processing, so shipping and warehouse tools that pick up Processing orders do not pack them too early. Each order moves to Processing once: when its time to change ends, when the customer confirms nothing needs changing, or when you release it."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:217
+msgid "Let customers cancel"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:223
+msgid "Cancelling a paid order"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:224
+msgid "With a request, the order waits as \"Cancel requested\" until you approve or decline it on the Requests screen. Instant cancellation refunds the payment at once through the payment method and puts the items back in stock. Payment methods that cannot refund automatically leave a \"Manual refund needed\" task for you."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:227
+msgid "Send me a request to approve"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:228
+msgid "Cancel and refund at once"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:235
+msgid "Cancel single items"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:236
+msgid "Customers can cancel one item, or lower its quantity, instead of the whole order. Only those items are refunded."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:243
+msgid "Unpaid orders cancel at once"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:244
+msgid "Orders waiting for payment, unpaid bank transfer and cheque orders, and cash on delivery orders cancel without a request, because no money has to be returned. Their items go back in stock."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:251
+msgid "Ask for a reason"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:254
+msgid "Yes, a reason is required"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:255
+msgid "Yes, but customers may skip it"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:256
+msgid "No"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:264
+msgid "One reason per line. The reason is saved on the order and counted in the summary."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:271
+msgid "Allow a comment"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:272
+msgid "A text box where customers can explain in their own words."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:281
+msgid "Shipping address and phone"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:282
+msgid "The change is made at once when the shipping cost and tax stay the same. A new address that would change them is sent to you as a request."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:288
+msgid "Billing address and phone"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:289
+msgid "The billing email address can never be changed online."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:295
+msgid "Size, colour and other options"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:296
+msgid "Customers can switch an item to another option of the same product that is in stock. Same price: nothing to pay. Higher price: they pay the difference. Lower price: the difference is refunded."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:302
+msgid "Quantities"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:303
+msgid "More units: the customer pays the difference. Fewer units: the difference is refunded. Stock and the product's quantity rules are respected."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:309
+#: templates/change-order.php:442
+msgid "Order note"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:310
+msgid "The delivery instructions or gift message written at checkout."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:316
+msgid "\"All good\" button"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:317
+msgid "Customers can confirm that nothing needs changing, which closes their time to change early. With the hold on, the order moves straight to Processing."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:323
+msgid "Time to pay the difference (hours)"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:324
+msgid "A change that costs more is applied once the customer pays the difference through the link we email them. Until then the order stays as it was. An unpaid link is cancelled after this time, or earlier when the customer's time to change the order ends."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:334
+msgid "No changes for these categories"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:335
+msgid "Items in these categories (and their subcategories) cannot be swapped or have their quantity changed, for example made-to-order or personalised products. Each product can also be marked on its own edit screen."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:341
+msgid "No cancellation for these categories"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:342
+msgid "Orders with an item from these categories cannot be cancelled online, for example final-sale items. Bundles, composite products, subscriptions, bookings and gift cards can never be changed online; their orders can still change the address."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:350
+msgid "Thank-you page"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:351
+msgid "Under the order details, on the classic and the block checkout. For a custom thank-you page or any other page, add the \"Change or cancel order\" block, the Elementor widget or the [wpdevart_ceo_order_actions] shortcode."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:357
+msgid "My Account order list"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:363
+msgid "My Account order page"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:369
+msgid "Link in the order emails"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:370
+msgid "A \"change or cancel\" link in the processing, on-hold and order details emails (and in the pre-order confirmation of WpDevArt Pre-Orders), while changes are open. Guests use this link: it opens their order securely and stops working soon after the time to change or cancel ends (after 30 days for orders not paid yet, at the release for pre-orders)."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:376
+msgid "Show the time left"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:377
+msgid "For example: \"You can change or cancel this order for 47 min.\""
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:383
+msgid "Tell customers what changed"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:384
+msgid "Each change adds a short note the customer sees on their order. Your own note with every detail is always added."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:392
+msgid "Change button"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:398
+msgid "Cancel button"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:404
+msgid "Time left"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:411
+msgid "Changes closed"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:412
+msgid "Shown on the order page after the time to change ends."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:418
+msgid "Change not possible online"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:419
+msgid "Shown when a change cannot be made online, for example for a locked product."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:425
+msgid "Request sent"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:432
+#: includes/class-wpdevart-ceo-changes.php:406
+#: includes/class-wpdevart-ceo-changes.php:435
+#: includes/emails/class-wpdevart-ceo-email-order-cancelled.php:25
+msgid "Order cancelled"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:439
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:22
+msgid "Order changed"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:446
+msgid "Difference to pay"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:453
+msgid "Order confirmed (\"All good\")"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:462
+msgid "Delete data on uninstall"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings-schema.php:463
+msgid "When the plugin is deleted, also delete its settings and summary. Notes and refunds on your orders always stay."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:95
+#: includes/admin/class-wpdevart-ceo-settings.php:575
+#: includes/admin/class-wpdevart-ceo-settings.php:576
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:144
+#: includes/admin/class-wpdevart-ceo-settings.php:999
+#: includes/admin/class-wpdevart-ceo-settings.php:1066
+msgid "Save Changes"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:145
+msgid "Saving…"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:146
+msgid "Saved ✓"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:147
+msgid "The settings could not be saved. Please try again."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:148
+msgid "You have unsaved changes. Leave this tab and lose them?"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:150
+msgid "Reset all settings on this tab to their defaults? This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:151
+msgid "Restoring defaults…"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:152
+msgid "Working…"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:153
+msgid "That did not work. Please try again."
+msgstr ""
+
+#. translators: %s: title of the setting this one depends on, such as "Show in product lists".
+#: includes/admin/class-wpdevart-ceo-settings.php:155
+#, php-format
+msgid "Unavailable: turn on “%s” to use this setting."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:250
+#: includes/admin/class-wpdevart-ceo-settings.php:340
+#: includes/admin/class-wpdevart-ceo-settings.php:1402
+#: includes/admin/class-wpdevart-ceo-settings.php:1419
+msgid "You do not have permission to change these settings."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:268
+msgid "Settings saved. Please read the notice at the top of the page."
+msgid_plural "Settings saved. Please read the notices at the top of the page."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:269
+#: includes/admin/class-wpdevart-ceo-settings.php:1423
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:282
+msgid "The settings could not be saved."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:346
+msgid "Default settings restored."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:349
+msgid "The settings could not be reset."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:380
+#: includes/admin/class-wpdevart-ceo-settings.php:396
+msgid "Customers can now change and cancel their orders."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:413
+msgid "Test mode: only shop managers see the Change and Cancel buttons. Place a test order, try a change and a cancellation, then go live."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:414
+#: includes/admin/class-wpdevart-ceo-settings.php:1261
+msgid "Go live"
+msgstr ""
+
+#. translators: %s: settings page URL.
+#: includes/admin/class-wpdevart-ceo-settings.php:490
+#, php-format
+msgid "<strong>WpDevArt: Cancel & Edit Orders for WooCommerce</strong> is ready, in test mode: only shop managers see the Change and Cancel buttons until you go live. Choose how long customers can change their orders under <a href=\"%s\">Cancel/Edit Orders → Settings</a>."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:537
+msgid "Your customers have been changing and cancelling their own orders for a week."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:538
+msgid "If WpDevArt: Cancel & Edit Orders for WooCommerce helps your store, a short review on wordpress.org helps other store owners find it."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:541
+msgid "Leave a review"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:541
+#: includes/admin/class-wpdevart-ceo-settings.php:642
+#: includes/admin/class-wpdevart-ceo-settings.php:647
+#: includes/admin/class-wpdevart-ceo-settings.php:818
+#: includes/admin/class-wpdevart-ceo-settings.php:1389
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:542
+msgid "No, thanks"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:563
+msgid "WpDevArt — Cancel & Edit Orders"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:564
+msgid "Cancel/Edit Orders"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:586
+#: includes/admin/class-wpdevart-ceo-settings.php:587
+#: includes/admin/class-wpdevart-ceo-settings.php:743
+msgid "Featured Themes"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:595
+#: includes/admin/class-wpdevart-ceo-settings.php:596
+#: includes/admin/class-wpdevart-ceo-settings.php:804
+msgid "Featured Plugins"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:609
+#: includes/admin/class-wpdevart-ceo-settings.php:610
+msgid "Support or Any Ideas?"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:642
+msgid "Get Premium"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:647
+msgid "Get Support"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:673
+msgid "TiStore is one of the best eCommerce WordPress themes that is fully integrated with WooCommerce."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:679
+msgid "Fitness and Gym WDA is a dynamic and visually striking theme designed for fitness businesses."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:685
+msgid "JewStore is a WordPress WooCommerce theme designed for jewelry stores and blogs."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:691
+msgid "The theme is designed for authors, writers, literary professionals, and publishing-related websites."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:697
+msgid "The WordPress Car Rental WDA theme is designed specifically for car rental services."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:703
+msgid "It is a responsive and user-friendly theme designed specifically for coffee shop or cafe websites."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:709
+msgid "Wedding Planner is a responsive WordPress theme that is fully integrated with WooCommerce."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:715
+msgid "AstroStar is one of the best and well-designed WordPress astrology themes."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:721
+msgid "This is a responsive and WooCommerce-ready electronic store theme."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:727
+msgid "The Fashion Shop is one of the best responsive WordPress WooCommerce themes for creating a fashion store website."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:733
+msgid "The Clothing WordPress theme is one of the best responsive eCommerce themes available for WordPress."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:739
+msgid "Life Coach: Coaching WDA is a modern, professional, and feature-rich WordPress theme."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:743
+msgid "Check Theme"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:743
+msgid "Check All Themes"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:758
+msgid "WooCommerce Wishlist and Quick View plugin is a must-have tool for any online store."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:764
+msgid "The AI Schema & GEO is a powerful tool for improving your site’s visibility in AI-powered search."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:770
+msgid "This plugin allows you to turn any product into a pre-order item with a release date and countdown."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:776
+msgid "This WooCommerce plugin is a great solution for duplicating, recurring, and B2B quick orders."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:782
+msgid "The plugin is an awesome tool to show your visitors that you are working on your website to make it better."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:788
+msgid "WordPress Pricing Table plugin is a nice tool for creating beautiful pricing tables."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:794
+msgid "The plugin is a great tool for adding organizational charts to your WordPress websites."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:800
+msgid "Gallery plugin is a useful tool that will help you to create Galleries and Albums."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:804
+msgid "Check Plugin"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:804
+msgid "Check All Plugins"
+msgstr ""
+
+#. translators: 1: button text ("Check Theme" or "Check Plugin"), 2: name of the theme or plugin.
+#: includes/admin/class-wpdevart-ceo-settings.php:826
+#, php-format
+msgid "%1$s: %2$s (opens in a new tab)"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:992
+msgid "Other"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1010
+msgid "Cancel and edit orders settings"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1019
+msgid "Settings sections"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1065
+msgid "Reset Defaults"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1176
+msgid "Getting started"
+msgstr ""
+
+#. translators: 1: number of finished steps, 2: number of steps.
+#: includes/admin/class-wpdevart-ceo-settings.php:1181
+#, php-format
+msgid "%1$s of %2$s done"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1188
+msgid "A few steps from installing the plugin to customers who fix their own orders."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1195
+msgid "(done)"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1195
+msgid "(to do)"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1227
+msgid "Choose how long customers can change or cancel their orders"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1230
+msgid "Check and save"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1236
+msgid "Decide how paid orders are cancelled: requests you approve, or instant refunds"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1239
+msgid "Cancellation settings"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1247
+msgid "Place a test order and change or cancel it from My Account"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1250
+msgid "Open My Account"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1258
+msgid "Show the Change and Cancel buttons to every customer"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1284
+msgid "Orders changed"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1285
+msgid "Orders cancelled"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1286
+msgid "Items cancelled"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1287
+msgid "Refunded"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1288
+msgid "Differences paid"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1289
+msgid "Support emails saved"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1293
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1302
+msgid "Amounts are in your store currency; orders paid in other currencies are counted but not added up."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1306
+msgid "\"Support emails saved\" counts the changes, cancellations and requests customers made themselves."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1318
+msgid "Time left to change the order: 47 min, 3 h 10 min"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1319
+msgid "When the time to change ends: 14 Nov, 16:30"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1320
+msgid "The difference to pay, or the amount refunded in \"Order cancelled\" and \"Order changed\" (when nothing is refunded, their default text shows instead)"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1321
+msgid "The order number"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1325
+msgid "Placeholders"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1326
+msgid "Use these in the messages above. Translation plugins such as WPML and Polylang can translate your messages."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1332
+msgid "Copy"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1338
+msgid "Template override"
+msgstr ""
+
+#. translators: 1: theme folder, 2: template file path.
+#: includes/admin/class-wpdevart-ceo-settings.php:1343
+#, php-format
+msgid "The markup of the buttons and the change page can be changed by copying the plugin's templates to %1$s, for example %2$s."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1358
+msgid "Add products to an order"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1358
+msgid "Customers add more products to the order they already placed, shipped in the same parcel."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1359
+msgid "Suggested products while editing"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1359
+msgid "Up-sells, cross-sells or your own picks on the change page, with an optional discount for adding now."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1360
+msgid "\"Add to your order\" offers"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1360
+msgid "A one-click offer on the thank-you page and in the confirmation email, added to the order already placed."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1361
+msgid "Save the cancellation"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1361
+msgid "Offer a discount, a size swap, an address fix or store credit before the customer cancels."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1362
+msgid "Store credit with a bonus"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1362
+msgid "Customers choose money back or store credit, for example 110% of the amount."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1363
+msgid "Cancellation and restocking fees"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1363
+msgid "A fixed or percentage fee that can rise with time since the order."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1364
+msgid "Charge the saved card"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1364
+msgid "Stripe and WooPayments charge the difference to the card used at checkout, with no pay link."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1365
+msgid "Reminders for unpaid differences"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1365
+msgid "Reminder emails, then the change is reversed if it stays unpaid."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1366
+msgid "Changes open until your dispatch cut-off"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1366
+msgid "Changes stay open until your daily packing time, skipping weekends and holidays."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1367
+msgid "Rules"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1367
+msgid "Different times and permissions by customer role, payment, shipping, order total, product and country."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1368
+msgid "Address changes with new shipping and tax"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1368
+msgid "Shipping and tax are worked out again for the new address, and the difference is charged or refunded."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1369
+msgid "Change or upgrade the shipping method"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1369
+msgid "Customers upgrade to express or switch to local pickup."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1370
+msgid "Swap for a different product"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1370
+msgid "Replace an item with another product from groups you allow."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1371
+msgid "Apply a forgotten coupon"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1371
+msgid "The discount is refunded to the customer."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1372
+msgid "Ask for any other change"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1372
+msgid "A free-text request for changes the plugin cannot make by itself."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1373
+msgid "Edit paid orders yourself"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1373
+msgid "Change items and addresses on paid orders from the order screen, with refunds and pay links handled for you."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1374
+msgid "Payment method overview"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1374
+msgid "See which payment methods refund automatically and which can charge a saved card."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1375
+msgid "Refund rules"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1375
+msgid "Choose how shipping, coupons and free-shipping minimums are handled after a change."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1376
+msgid "Multi-currency stores"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1376
+msgid "Swaps, extra units and new products priced in the order's currency through WPML, CURCY, Aelia or WooPayments."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1377
+msgid "Reports, activity log and webhooks"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1377
+msgid "Cancellation reasons, saved sales, products often swapped, a searchable log, and webhooks for your warehouse."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1378
+msgid "EU withdrawal"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1378
+msgid "A link to the right withdrawal form, and withdrawals processed with automatic refunds."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1382
+msgid "WpDevArt: Cancel & Edit Orders for WooCommerce Premium"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1383
+msgid "Everything in the free plugin stays free and fully working. The premium add-on adds the features that bring in more sales and save more time."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1389
+msgid "Learn more about Premium"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1406
+msgid "Default settings restored for this tab."
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1746
+#: includes/admin/class-wpdevart-ceo-settings.php:1753
+msgid "— Select a page —"
+msgstr ""
+
+#: includes/admin/class-wpdevart-ceo-settings.php:1780
+msgid "Choose categories…"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-blocks.php:48
+#: includes/integrations/elementor/class-wpdevart-ceo-elementor-widget.php:33
+#: includes/integrations/elementor/class-wpdevart-ceo-elementor-widget.php:107
+msgid "Change or cancel order"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-blocks.php:49
+msgid "The time left and the Change and Cancel buttons, for the order on this page or the customer's latest order that can still be changed."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:70
+msgid "This order is being changed right now. Please try again in a moment."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:77
+msgid "The order could not be found."
+msgstr ""
+
+#. translators: %s: name of the shop manager.
+#: includes/class-wpdevart-ceo-changes.php:115
+#, php-format
+msgid "by %s"
+msgstr ""
+
+#. translators: %s: name of the shop manager.
+#: includes/class-wpdevart-ceo-changes.php:115
+msgid "by the store"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:118
+msgid "automatically"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:118
+msgid "by the customer"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:159
+msgid "The change it paid for no longer applies."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:322
+msgid "This order is already cancelled."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:345
+msgid "The refund changed in the meantime. Please check it again before you cancel."
+msgstr ""
+
+#. translators: 1: who cancelled, 2: the reason (may be empty).
+#: includes/class-wpdevart-ceo-changes.php:366
+#, php-format
+msgid "Order cancelled %1$s.%2$s"
+msgstr ""
+
+#. translators: %s: reason.
+#: includes/class-wpdevart-ceo-changes.php:368
+#: includes/class-wpdevart-ceo-changes.php:1742
+#, php-format
+msgid "Reason: %s."
+msgstr ""
+
+#. translators: %s: customer's comment.
+#: includes/class-wpdevart-ceo-changes.php:368
+#: includes/class-wpdevart-ceo-changes.php:1747
+#: includes/class-wpdevart-ceo-privacy.php:72
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:72
+#, php-format
+msgid "Comment: %s"
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-wpdevart-ceo-changes.php:423
+#: includes/class-wpdevart-ceo-changes.php:443
+#: includes/class-wpdevart-ceo-money.php:1162
+#, php-format
+msgid "The refund could not be recorded: %s. Please refund the customer yourself."
+msgstr ""
+
+#. translators: %s: number of the cancelled order.
+#: includes/class-wpdevart-ceo-changes.php:448
+#, php-format
+msgid "Cancelled together with order #%s."
+msgstr ""
+
+#. translators: 1: difference order number, 2: amount refunded.
+#: includes/class-wpdevart-ceo-changes.php:455
+#, php-format
+msgid "Difference order #%1$s was cancelled with this order (%2$s refunded)."
+msgstr ""
+
+#. translators: %s: difference order number.
+#: includes/class-wpdevart-ceo-changes.php:457
+#, php-format
+msgid "Difference order #%s was cancelled with this order."
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/class-wpdevart-ceo-changes.php:595
+#, php-format
+msgid "%s: change the option or the quantity, one at a time."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:609
+msgid "That option is not available."
+msgstr ""
+
+#. translators: %s: product name with its option.
+#: includes/class-wpdevart-ceo-changes.php:620
+#, php-format
+msgid "%s is out of stock."
+msgstr ""
+
+#. translators: 1: product name, 2: new option such as "Size: L".
+#: includes/class-wpdevart-ceo-changes.php:654
+#: includes/class-wpdevart-ceo-changes.php:1174
+#, php-format
+msgid "%1$s: changed to %2$s"
+msgstr ""
+
+#. translators: 1: product name, 2: new option, 3: amount refunded.
+#: includes/class-wpdevart-ceo-changes.php:659
+#, php-format
+msgid "%1$s: changed to %2$s (%3$s back)"
+msgstr ""
+
+#. translators: 1: product name, 2: new option.
+#: includes/class-wpdevart-ceo-changes.php:664
+#, php-format
+msgid "Price difference: %1$s → %2$s"
+msgstr ""
+
+#. translators: 1: product name, 2: new option.
+#: includes/class-wpdevart-ceo-changes.php:671
+#, php-format
+msgid "%1$s: changed to %2$s once the difference is paid"
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/class-wpdevart-ceo-changes.php:698
+#, php-format
+msgid "%s: removed"
+msgstr ""
+
+#. translators: 1: product name, 2: old quantity, 3: new quantity.
+#: includes/class-wpdevart-ceo-changes.php:700
+#: includes/class-wpdevart-ceo-changes.php:756
+#, php-format
+msgid "%1$s: quantity %2$s → %3$s"
+msgstr ""
+
+#. translators: 1: product name, 2: amount refunded.
+#: includes/class-wpdevart-ceo-changes.php:706
+#, php-format
+msgid "%1$s: removed (%2$s back)"
+msgstr ""
+
+#. translators: 1: product name, 2: old quantity, 3: new quantity, 4: amount refunded.
+#: includes/class-wpdevart-ceo-changes.php:708
+#, php-format
+msgid "%1$s: quantity %2$s → %3$s (%4$s back)"
+msgstr ""
+
+#. translators: 1: product name, 2: largest quantity.
+#: includes/class-wpdevart-ceo-changes.php:738
+#, php-format
+msgid "%1$s: at most %2$s."
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/class-wpdevart-ceo-changes.php:743
+#, php-format
+msgid "There is not enough stock of %s."
+msgstr ""
+
+#. translators: 1: product name, 2: old quantity, 3: new quantity.
+#: includes/class-wpdevart-ceo-changes.php:758
+#, php-format
+msgid "%1$s: quantity %2$s → %3$s once the difference is paid"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:762
+#: includes/class-wpdevart-ceo-changes.php:1337
+#: includes/class-wpdevart-ceo-changes.php:1613
+msgid "Nothing was changed."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:766
+msgid "To remove every item, cancel the whole order instead."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:871
+#: includes/class-wpdevart-ceo-money.php:772
+msgid "Prices or stock changed in the meantime. Please check the change again."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:920
+msgid "Items changed"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:926
+msgid "The change could not be made: its refund failed."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:929
+msgid "The refund could not be made."
+msgstr ""
+
+#. translators: 1: who changed the order, 2: list of changes.
+#: includes/class-wpdevart-ceo-changes.php:949
+#, php-format
+msgid "Order changed %1$s: %2$s"
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/class-wpdevart-ceo-changes.php:949
+#, php-format
+msgid "Refunded: %s."
+msgstr ""
+
+#. translators: 1: amount, 2: difference order number.
+#: includes/class-wpdevart-ceo-changes.php:949
+#, php-format
+msgid "To pay: %1$s (order #%2$s)."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1162
+msgid "The order can no longer be changed."
+msgstr ""
+
+#. translators: 1: number of units, 2: product name, 3: difference order number.
+#: includes/class-wpdevart-ceo-changes.php:1183
+#, php-format
+msgid "%1$s more × %2$s (on order #%3$s)"
+msgstr ""
+
+#. translators: 1: difference order number, 2: amount paid, 3: list of changes.
+#: includes/class-wpdevart-ceo-changes.php:1207
+#, php-format
+msgid "Difference order #%1$s paid (%2$s): %3$s. Ship its items together with this order."
+msgstr ""
+
+#. translators: 1: difference order number, 2: amount paid, 3: list of changes.
+#: includes/class-wpdevart-ceo-changes.php:1209
+#, php-format
+msgid "Difference order #%1$s paid (%2$s): %3$s."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1271
+msgid "We do not ship to that country."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1284
+msgid "Please choose a valid state or county."
+msgstr ""
+
+#. translators: %s: field label.
+#: includes/class-wpdevart-ceo-changes.php:1298
+#, php-format
+msgid "%s is required."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1306
+msgid "Please enter a valid postcode / ZIP."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1311
+msgid "Please enter a valid phone number."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1566
+#: includes/emails/class-wpdevart-ceo-email.php:125
+#: templates/change-order.php:414
+msgid "Billing address"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1566
+#: includes/emails/class-wpdevart-ceo-email.php:125
+#: templates/change-order.php:414
+msgid "Shipping address"
+msgstr ""
+
+#. translators: 1: "Shipping address" or "Billing address", 2: who changed it, 3: old address, 4: new address.
+#: includes/class-wpdevart-ceo-changes.php:1573
+#, php-format
+msgid "%1$s changed %2$s. Before: %3$s. Now: %4$s."
+msgstr ""
+
+#. translators: 1: "Shipping address" or "Billing address", 2: new address.
+#: includes/class-wpdevart-ceo-changes.php:1575
+#, php-format
+msgid "%1$s changed to: %2$s"
+msgstr ""
+
+#. translators: 1: who changed it, 2: new note.
+#: includes/class-wpdevart-ceo-changes.php:1622
+#, php-format
+msgid "Order note changed %1$s: \"%2$s\""
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1664
+msgid "Changes to the order were closed before it was paid."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1669
+msgid "The customer confirmed that nothing needs changing: changes are closed."
+msgstr ""
+
+#. translators: %s: who closed the changes.
+#: includes/class-wpdevart-ceo-changes.php:1671
+#, php-format
+msgid "Changes closed %s."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1695
+msgid "This order has no open request."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1703
+msgid "This request is no longer open: the order status was changed."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1738
+msgid "The customer asked to cancel the order."
+msgstr ""
+
+#. translators: %s: the customer's request, in their words.
+#: includes/class-wpdevart-ceo-changes.php:1751
+#, php-format
+msgid "The customer asked for a change: %s"
+msgstr ""
+
+#. translators: %s: new address.
+#: includes/class-wpdevart-ceo-changes.php:1755
+#, php-format
+msgid "The customer asked to change the address to: %s. It changes the shipping cost or tax, so it waits for your approval (shipping and tax are not recalculated when you approve it)."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1795
+msgid "Please tell us what to change."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1804
+msgid "This order already has a request waiting for the store."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1853
+msgid "The customer's personal data was erased, so this address change can no longer be approved. Please decline it."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1880
+msgid "Change request approved."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1893
+msgid "Address change approved."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-changes.php:1938
+msgid "The customer withdrew their request."
+msgstr ""
+
+#. translators: 1: who declined, 2: message to the customer.
+#: includes/class-wpdevart-ceo-changes.php:1941
+#, php-format
+msgid "Request declined %1$s.%2$s"
+msgstr ""
+
+#. translators: %s: message.
+#: includes/class-wpdevart-ceo-changes.php:1941
+#, php-format
+msgid "Message: %s"
+msgstr ""
+
+#. translators: %s: cancellation reason.
+#: includes/class-wpdevart-ceo-emails.php:217
+#, php-format
+msgid "Cancellation reason: %s"
+msgstr ""
+
+#. translators: %s: number of the changed order.
+#: includes/class-wpdevart-ceo-emails.php:224
+#, php-format
+msgid "This order pays for a change to order #%s. Its items go out with that order."
+msgstr ""
+
+#. translators: %s: new order note.
+#: includes/class-wpdevart-ceo-emails.php:320
+#, php-format
+msgid "Order note: %s"
+msgstr ""
+
+#. translators: %s: the customer's request, in their words.
+#: includes/class-wpdevart-ceo-emails.php:357
+#: includes/emails/class-wpdevart-ceo-email-request-received.php:61
+#, php-format
+msgid "Your request: %s"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-emails.php:415
+msgid "T-shirt: size M → L"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-emails.php:416
+msgid "Mug: 2 → 1"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-emails.php:428
+#: includes/class-wpdevart-ceo-emails.php:432
+#: includes/wpdevart-ceo-functions.php:38
+msgid "I ordered by mistake"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-emails.php:436
+msgid "Your order has already left our warehouse."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-emails.php:449
+msgid "This payment method cannot refund automatically."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-frontend.php:117
+#: includes/wpdevart-ceo-functions.php:111
+#: assets/js/wpdevart-ceo-block-editor.js:75
+msgid "Change order"
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/class-wpdevart-ceo-frontend.php:121
+#, php-format
+msgid "Change order #%s"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-frontend.php:202
+msgid "Please log in to your account to change this order."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/class-wpdevart-ceo-frontend.php:697
+#, php-format
+msgid "Change order %s"
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/class-wpdevart-ceo-frontend.php:706
+#, php-format
+msgid "Cancel order %s"
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/class-wpdevart-ceo-frontend.php:714
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:155
+#: templates/change-order.php:101
+#: templates/order-actions.php:41
+#, php-format
+msgid "Pay %s"
+msgstr ""
+
+#. translators: %s: linked order number.
+#: includes/class-wpdevart-ceo-frontend.php:837
+#, php-format
+msgid "This order pays for the change you made to order %s. Its items ship together with that order."
+msgstr ""
+
+#. translators: %s: linked order number.
+#: includes/class-wpdevart-ceo-frontend.php:839
+#, php-format
+msgid "This order pays the price difference for the option you chose on order %s."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-frontend.php:1126
+msgid "This page has expired. Please try again."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-frontend.php:1197
+msgid "Please choose a reason."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-frontend.php:1402
+msgid "Too many attempts. Please try again in 15 minutes."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-frontend.php:1416
+msgid "That email address does not match the order."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-frontend.php:1436
+msgid "Your request was withdrawn. Your order stays as it was."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/class-wpdevart-ceo-frontend.php:1448
+#: includes/class-wpdevart-ceo-frontend.php:1488
+#: includes/class-wpdevart-ceo-frontend.php:1517
+#: includes/emails/class-wpdevart-ceo-email-order-cancelled.php:61
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:144
+#, php-format
+msgid "We will refund %s to you."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/class-wpdevart-ceo-frontend.php:1450
+#: includes/class-wpdevart-ceo-frontend.php:1490
+#: includes/class-wpdevart-ceo-frontend.php:1519
+#: includes/emails/class-wpdevart-ceo-email-order-cancelled.php:63
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:146
+#, php-format
+msgid "%s has been refunded to your payment method."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-frontend.php:1478
+#: includes/class-wpdevart-ceo-frontend.php:1507
+msgid "Almost done: your change is made once you pay the difference."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-frontend.php:1496
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:159
+msgid "The changes that cost more are made once the difference is paid."
+msgstr ""
+
+#. translators: 1: number of days, 2: number of hours.
+#: includes/class-wpdevart-ceo-frontend.php:1613
+#: includes/class-wpdevart-ceo-window.php:663
+#, php-format
+msgid "%1$s day %2$s h"
+msgid_plural "%1$s days %2$s h"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of hours, 2: number of minutes.
+#: includes/class-wpdevart-ceo-frontend.php:1622
+#: includes/class-wpdevart-ceo-window.php:677
+#, php-format
+msgid "%1$s h %2$s min"
+msgstr ""
+
+#. translators: %s: number of hours.
+#: includes/class-wpdevart-ceo-frontend.php:1624
+#: includes/class-wpdevart-ceo-window.php:669
+#, php-format
+msgid "%s h"
+msgstr ""
+
+#. translators: %s: number of minutes.
+#: includes/class-wpdevart-ceo-frontend.php:1626
+#: includes/class-wpdevart-ceo-window.php:681
+#, php-format
+msgid "%s min"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-hold.php:169
+msgid "Waiting in \"Open for changes\" while the customer can still change the order. It moves to Processing by itself when that time ends."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-hold.php:239
+msgid "Released for packing: the time to change the order ended."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-hold.php:240
+msgid "Released for packing: the customer confirmed that nothing needs changing."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-hold.php:241
+msgid "Released for packing by a shop manager."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-hold.php:242
+msgid "Released: the order has shipped."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-links.php:165
+msgid "This link is not valid. Please copy the whole link from your order email."
+msgstr ""
+
+#. translators: 1: amount, 2: error message or reason.
+#: includes/class-wpdevart-ceo-money.php:483
+#, php-format
+msgid "Manual refund needed: %1$s was recorded as refunded, but the payment method did not send the money back (%2$s). Please refund it to the customer yourself."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-money.php:485
+msgid "this payment method cannot refund automatically"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-money.php:719
+msgid "The payment for the change could not be prepared."
+msgstr ""
+
+#. translators: %s: number of the changed order.
+#: includes/class-wpdevart-ceo-money.php:776
+#, php-format
+msgid "Payment for a change to order #%s. Items on this order ship together with that order."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-money.php:994
+msgid "The order it was created for can no longer be changed."
+msgstr ""
+
+#. translators: 1: difference order number, 2: date and time.
+#: includes/class-wpdevart-ceo-money.php:1009
+#, php-format
+msgid "The difference order #%1$s is authorised, not paid yet: capture its payment before %2$s to make the change. Otherwise it is cancelled and the authorisation released."
+msgstr ""
+
+#. translators: %s: difference order number.
+#: includes/class-wpdevart-ceo-money.php:1027
+#, php-format
+msgid "The difference order #%s was cancelled: the change it was created for was not made."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-money.php:1148
+msgid "Cash on delivery cannot pay for a change: the change was not made."
+msgstr ""
+
+#. translators: %s: number of the changed order.
+#: includes/class-wpdevart-ceo-money.php:1150
+#, php-format
+msgid "Cash on delivery cannot pay for a change to order #%s, so the change was not made."
+msgstr ""
+
+#. translators: %s: difference order number.
+#: includes/class-wpdevart-ceo-money.php:1152
+#, php-format
+msgid "Difference order #%s was placed with cash on delivery, which takes no money for a change: it was cancelled and the change was not made."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-money.php:1157
+msgid "Paid too late: the change was not made"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-money.php:1166
+msgid "Paid after the order could no longer be changed: the change was not made."
+msgstr ""
+
+#. translators: %s: number of the changed order.
+#: includes/class-wpdevart-ceo-money.php:1172
+#, php-format
+msgid "Your payment for the change to order #%s came after the order could no longer be changed, so the change was not made. Your payment was refunded."
+msgstr ""
+
+#. translators: %s: number of the changed order.
+#: includes/class-wpdevart-ceo-money.php:1174
+#, php-format
+msgid "Your payment for the change to order #%s came after the order could no longer be changed, so the change was not made. We will refund your payment."
+msgstr ""
+
+#. translators: %s: difference order number.
+#: includes/class-wpdevart-ceo-money.php:1177
+#, php-format
+msgid "Difference order #%s was paid after this order could no longer be changed (shipped, cancelled, or its time to change ended): the change was not made and the payment was refunded."
+msgstr ""
+
+#. translators: %s: difference order number.
+#: includes/class-wpdevart-ceo-money.php:1179
+#, php-format
+msgid "Difference order #%s was paid after this order could no longer be changed (shipped, cancelled, or its time to change ended): the change was not made. Please refund its payment by hand."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-money.php:1235
+msgid "Not paid in time: the change it was created for was not made."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-privacy.php:52
+msgid "Cancellation reason"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-privacy.php:63
+msgid "Cancellation, waiting for the store"
+msgstr ""
+
+#. translators: %s: the customer's request, in their words.
+#: includes/class-wpdevart-ceo-privacy.php:78
+#, php-format
+msgid "Change request, waiting for the store: %s"
+msgstr ""
+
+#. translators: %s: new address.
+#: includes/class-wpdevart-ceo-privacy.php:82
+#, php-format
+msgid "Address change, waiting for the store: %s"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-privacy.php:88
+msgid "Open request"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-privacy.php:141
+msgid "This plugin lets customers change or cancel their orders for a short time after they order. It sends no data to outside services: refunds go through your payment method, like any WooCommerce refund."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-privacy.php:142
+msgid "Changing or cancelling an order"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-privacy.php:143
+msgid "Suggested text:"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-privacy.php:144
+msgid "When you change or cancel an order on our site, we save what you changed, the cancellation reason you chose and any comment you wrote with your order. If a change needs our approval, we keep your request, including a new address if you asked for one, until we approve or decline it. If you ordered without an account, we may ask for the email address of your order to confirm it is you, and remember this in your browser session. A refund for a change or cancellation is sent to the payment provider you paid with. We keep this information with your order for as long as we keep the order."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-statuses.php:103
+msgid "The customer's request is closed: the order status was changed."
+msgstr ""
+
+#. translators: %s: order status, such as "Processing".
+#: includes/class-wpdevart-ceo-statuses.php:153
+#, php-format
+msgid "Cancellation request set by hand. On the Requests screen, Approve cancels the order (a paid order is refunded) and Decline moves it back to %s."
+msgstr ""
+
+#. translators: %s: order status, such as "Processing".
+#: includes/class-wpdevart-ceo-statuses.php:155
+#, php-format
+msgid "Change request set by hand: there is no change to apply. On the Requests screen, Approve or Decline moves the order back to %s."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-statuses.php:179
+msgctxt "Order status"
+msgid "Open for changes"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-statuses.php:180
+msgctxt "Order status"
+msgid "Cancellation requested"
+msgstr ""
+
+#: includes/class-wpdevart-ceo-statuses.php:181
+msgctxt "Order status"
+msgid "Change awaiting approval"
+msgstr ""
+
+#. translators: %s: number of orders.
+#: includes/class-wpdevart-ceo-statuses.php:194
+#, php-format
+msgid "Open for changes <span class=\"count\">(%s)</span>"
+msgid_plural "Open for changes <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of orders.
+#: includes/class-wpdevart-ceo-statuses.php:196
+#, php-format
+msgid "Cancellation requested <span class=\"count\">(%s)</span>"
+msgid_plural "Cancellation requested <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of orders.
+#: includes/class-wpdevart-ceo-statuses.php:198
+#, php-format
+msgid "Change awaiting approval <span class=\"count\">(%s)</span>"
+msgid_plural "Change awaiting approval <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wpdevart-ceo-statuses.php:479
+msgid "Released for packing: WpDevArt Cancel & Edit Orders was deactivated."
+msgstr ""
+
+#: includes/class-wpdevart-ceo-statuses.php:495
+msgid "The customer's request was not decided: WpDevArt Cancel & Edit Orders was deactivated, so the request is closed and the order went back to its earlier status. Please answer the customer yourself."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-manual-refund.php:23
+msgid "Sent to the store when a refund was recorded but the payment method (for example bank transfer) could not send the money back."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-manual-refund.php:34
+msgid "[{site_title}]: Refund order #{order_number} by hand"
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/emails/class-wpdevart-ceo-email-admin-manual-refund.php:57
+#, php-format
+msgid "Please pay %s back to the customer yourself. The refund is recorded on the order, but the payment method did not send the money back."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/emails/class-wpdevart-ceo-email-admin-manual-refund.php:61
+#, php-format
+msgid "Payment method message: %s"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-manual-refund.php:64
+#: includes/emails/class-wpdevart-ceo-email-admin-order-changed.php:87
+msgid "Open the order"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-manual-refund.php:66
+msgid "When it is done, click \"I refunded it\" in the Cancel & Edit Orders box of the order."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:22
+msgid "New cancellation or change request"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:23
+msgid "Sent to the store when a customer asks to cancel a paid order or to change an address that changes the shipping cost or tax."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:34
+msgid "[{site_title}]: New request for order #{order_number}"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:43
+msgid "A customer request is waiting"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:56
+msgid "The customer asked to cancel this order. It is not packed while you decide."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:57
+msgid "The customer asked to change the address of this order. It changes the shipping cost or tax, so it waits for your approval."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:61
+msgid "The customer asked for a change the plugin cannot make by itself. Make it on the order screen, then approve the request; or decline it with a message. The order is not packed until then."
+msgstr ""
+
+#. translators: %s: the customer's request, in their words.
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:63
+#, php-format
+msgid "Request: %s"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-new-request.php:84
+msgid "Approve or decline"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-order-changed.php:21
+msgid "Customer changed an order"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-order-changed.php:22
+msgid "Sent to the store when a customer changes items, an address or the order note."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-order-changed.php:33
+msgid "[{site_title}]: Order #{order_number} was changed by the customer"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-order-changed.php:42
+msgid "Order changed by the customer"
+msgstr ""
+
+#. translators: 1: amount refunded through the payment method, 2: amount the store pays back by hand.
+#: includes/emails/class-wpdevart-ceo-email-admin-order-changed.php:61
+#, php-format
+msgid "%1$s was refunded automatically. Please refund %2$s to the customer by hand: the payment method could not."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/emails/class-wpdevart-ceo-email-admin-order-changed.php:68
+#, php-format
+msgid "Please refund %s to the customer by hand: the payment method could not."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/emails/class-wpdevart-ceo-email-admin-order-changed.php:70
+#, php-format
+msgid "%s was refunded automatically."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/emails/class-wpdevart-ceo-email-admin-order-changed.php:75
+#, php-format
+msgid "The customer was asked to pay %s for the change."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-order-changed.php:79
+msgid "If the order is already packed, check it against these changes."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-admin-order-changed.php:83
+msgid "The customer changed their order:"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-cancelled.php:26
+msgid "Sent to the customer when their order is cancelled through the plugin: by the customer, when you approve their request, or when you cancel it in the order screen box. It shows the refund. WooCommerce's own \"Cancelled order\" email to the customer is not sent for these orders."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-cancelled.php:37
+msgid "Your {site_title} order #{order_number} has been cancelled"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-cancelled.php:46
+msgid "Your order has been cancelled"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-cancelled.php:65
+msgid "No money was taken: the amount reserved on your card is released."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-cancelled.php:77
+msgid "We have approved your request: your order has been cancelled."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-cancelled.php:79
+msgid "Your order has been cancelled as you asked."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-cancelled.php:81
+#: includes/wpdevart-ceo-functions.php:118
+msgid "Your order has been cancelled."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:23
+msgid "Sent to the customer after their order was changed: items, address or an approved request. When a change costs more, it carries the button to pay the difference."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:34
+msgid "Your {site_title} order #{order_number} has been changed"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:43
+msgid "Your order has been changed"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:52
+msgid "Complete the change to your {site_title} order #{order_number}"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:61
+msgid "Complete the change to your order"
+msgstr ""
+
+#. translators: %s: list of placeholders.
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:73
+#, php-format
+msgid "Available placeholders: %s"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:86
+msgid "Subject (payment needed)"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:94
+msgid "Email heading (payment needed)"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:158
+msgid "The change is made once the difference is paid. Until then your order stays as it was."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:164
+msgid "Thank you. To complete the change to your order, please pay the difference:"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-order-changed.php:165
+msgid "Your order has been changed:"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-declined.php:21
+msgid "Request declined"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-declined.php:22
+msgid "Sent to the customer when you decline their cancellation or change request, with your message."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-declined.php:33
+msgid "About your request for order #{order_number}"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-declined.php:42
+msgid "We could not accept your request"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-declined.php:55
+msgid "We could not make the change you asked for. Your order stays as it was."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-declined.php:56
+msgid "We could not change the address of your order as you asked. Your order stays as it was."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-declined.php:58
+msgid "We could not cancel your order as you asked. Your order stays as it was and we will send it as planned."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-declined.php:63
+msgid "Our message"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-received.php:22
+msgid "Request received"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-received.php:23
+msgid "Sent to the customer after they asked to cancel a paid order, to change an address that changes the shipping cost or tax, or for another change."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-received.php:34
+msgid "We received your request for order #{order_number}"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-received.php:43
+msgid "We received your request"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-received.php:59
+msgid "We have received your request for a change to your order. We will email you as soon as we have looked at it. Your order is not packed until then."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-received.php:77
+msgid "We have received your request to cancel your order. We will email you as soon as we have decided. Your order is not packed while we look at it."
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email-request-received.php:78
+msgid "We have received your request to change the address of your order. It changes the shipping cost or tax, so we check it first and email you as soon as we have decided."
+msgstr ""
+
+#. translators: 1: "Shipping address" or "Billing address", 2: new address.
+#: includes/emails/class-wpdevart-ceo-email.php:128
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: includes/emails/class-wpdevart-ceo-email.php:218
+msgid "Recipient(s)"
+msgstr ""
+
+#. translators: %s: admin email address.
+#: includes/emails/class-wpdevart-ceo-email.php:221
+#, php-format
+msgid "Enter recipients (comma separated) for this email. Defaults to %s."
+msgstr ""
+
+#. translators: 1: new delivery estimate, 2: previous estimate.
+#: includes/integrations/class-wpdevart-ceo-own-plugins.php:201
+#, php-format
+msgid "Delivery estimate updated after the change: %1$s (was %2$s)."
+msgstr ""
+
+#. translators: %s: new delivery estimate.
+#: includes/integrations/class-wpdevart-ceo-own-plugins.php:203
+#, php-format
+msgid "New delivery estimate: %s"
+msgstr ""
+
+#. translators: %s: release date.
+#: includes/integrations/class-wpdevart-ceo-own-plugins.php:517
+#, php-format
+msgid "You can cancel this pre-order until it is released on %s."
+msgstr ""
+
+#: includes/integrations/class-wpdevart-ceo-own-plugins.php:518
+msgid "You can cancel this pre-order until it is released."
+msgstr ""
+
+#: includes/integrations/elementor/class-wpdevart-ceo-elementor-widget.php:115
+#: assets/js/wpdevart-ceo-block-editor.js:40
+msgid "Order ID"
+msgstr ""
+
+#: includes/integrations/elementor/class-wpdevart-ceo-elementor-widget.php:120
+msgid "Leave 0 to use the order of the page (thank-you and order pages, or a page whose link holds the order key), otherwise the customer's latest order that can still be changed."
+msgstr ""
+
+#: includes/integrations/elementor/class-wpdevart-ceo-elementor-widget.php:138
+msgid "Change or cancel order: customers see the time left and the Change and Cancel buttons here for their own order, while it can still be changed."
+msgstr ""
+
+#: includes/wpdevart-ceo-functions.php:39
+msgid "I chose the wrong size, colour or quantity"
+msgstr ""
+
+#: includes/wpdevart-ceo-functions.php:40
+msgid "I found it cheaper elsewhere"
+msgstr ""
+
+#: includes/wpdevart-ceo-functions.php:41
+msgid "Delivery would take too long"
+msgstr ""
+
+#: includes/wpdevart-ceo-functions.php:42
+msgid "I no longer need it"
+msgstr ""
+
+#: includes/wpdevart-ceo-functions.php:43
+msgid "Other reason"
+msgstr ""
+
+#: includes/wpdevart-ceo-functions.php:112
+#: assets/js/wpdevart-ceo-block-editor.js:76
+msgid "Cancel order"
+msgstr ""
+
+#. translators: Keep {time_left} as it is: it becomes the time left, such as "47 min".
+#: includes/wpdevart-ceo-functions.php:114
+msgid "You can change or cancel this order for {time_left}."
+msgstr ""
+
+#: includes/wpdevart-ceo-functions.php:115
+msgid "This order can no longer be changed online. Please contact us if you need help."
+msgstr ""
+
+#: includes/wpdevart-ceo-functions.php:116
+msgid "Please contact us to make this change."
+msgstr ""
+
+#: includes/wpdevart-ceo-functions.php:117
+msgid "Thank you. We have received your request and will reply by email."
+msgstr ""
+
+#: includes/wpdevart-ceo-functions.php:119
+msgid "Your order has been updated."
+msgstr ""
+
+#. translators: Keep {amount} as it is: it becomes the amount to pay, such as "$12.00".
+#: includes/wpdevart-ceo-functions.php:121
+msgid "Please pay {amount} to complete your change. Until then your order stays as it was."
+msgstr ""
+
+#: includes/wpdevart-ceo-functions.php:122
+msgid "Thank you. Your order is confirmed and we will prepare it now."
+msgstr ""
+
+#: templates/change-order.php:42
+msgid "Test mode: only shop managers see this page. Customers will see it once you go live."
+msgstr ""
+
+#: templates/change-order.php:47
+msgid "Confirm it is your order"
+msgstr ""
+
+#: templates/change-order.php:48
+msgid "For your security, please enter the email address you used for this order."
+msgstr ""
+
+#: templates/change-order.php:50
+msgid "Email address"
+msgstr ""
+
+#: templates/change-order.php:54
+msgid "Continue"
+msgstr ""
+
+#. translators: %s: order number.
+#: templates/change-order.php:63
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#. translators: 1: order date, 2: order status, 3: order total after refunds.
+#: templates/change-order.php:71
+#, php-format
+msgid "Placed on %1$s · %2$s · %3$s"
+msgstr ""
+
+#: templates/change-order.php:128
+msgid "Your cancellation request is waiting for the store"
+msgstr ""
+
+#: templates/change-order.php:129
+msgid "Your change request is waiting for the store"
+msgstr ""
+
+#: templates/change-order.php:133
+msgid "We will email you as soon as it is decided. Changed your mind? Withdraw the request and your order stays as it was."
+msgstr ""
+
+#: templates/change-order.php:135
+msgid "Withdraw my request"
+msgstr ""
+
+#: templates/change-order.php:150
+msgid "Please check your changes"
+msgstr ""
+
+#. translators: %s: amount.
+#: templates/change-order.php:162
+#, php-format
+msgid "You get back %s to your payment method."
+msgstr ""
+
+#. translators: %s: amount.
+#: templates/change-order.php:164
+#, php-format
+msgid "You get back %s: the store refunds it to you."
+msgstr ""
+
+#. translators: %s: amount.
+#: templates/change-order.php:178
+#, php-format
+msgid "You pay %s more. After you confirm, we show you a payment link. The changes that cost more are made once you pay; the others are made at once."
+msgstr ""
+
+#. translators: %s: amount.
+#: templates/change-order.php:180
+#, php-format
+msgid "You pay %s more. After you confirm, we show you a payment link; your order stays as it was until you pay."
+msgstr ""
+
+#: templates/change-order.php:188
+msgid "Your order total is worked out again; nothing is charged or refunded."
+msgstr ""
+
+#: templates/change-order.php:200
+msgid "Confirm changes"
+msgstr ""
+
+#: templates/change-order.php:201
+msgid "Back"
+msgstr ""
+
+#: templates/change-order.php:228
+msgid "Cancel this order?"
+msgstr ""
+
+#: templates/change-order.php:232
+msgid "We will send your cancellation request to the store. Your order is not packed while the store decides, and you get an email with the answer."
+msgstr ""
+
+#: templates/change-order.php:234
+msgid "Your order will be cancelled at once."
+msgstr ""
+
+#. translators: %s: amount.
+#: templates/change-order.php:237
+#, php-format
+msgid "Your order will be cancelled at once, and the store will refund %s to you."
+msgstr ""
+
+#. translators: %s: amount.
+#: templates/change-order.php:240
+#, php-format
+msgid "Your order will be cancelled at once, and %s refunded to your payment method."
+msgstr ""
+
+#: templates/change-order.php:281
+msgid "Send cancellation request"
+msgstr ""
+
+#: templates/change-order.php:281
+msgid "Yes, cancel my order"
+msgstr ""
+
+#: templates/change-order.php:282
+msgid "Keep my order"
+msgstr ""
+
+#: templates/change-order.php:318
+msgid "Items"
+msgstr ""
+
+#: templates/change-order.php:323
+msgid "Product"
+msgstr ""
+
+#: templates/change-order.php:324
+#: templates/change-order.php:338
+msgid "Option"
+msgstr ""
+
+#: templates/change-order.php:325
+#: templates/change-order.php:356
+msgid "Quantity"
+msgstr ""
+
+#: templates/change-order.php:335
+msgid "This item can't be changed online."
+msgstr ""
+
+#. translators: %s: product name.
+#: templates/change-order.php:343
+#, php-format
+msgid "Option for %s"
+msgstr ""
+
+#. translators: %s: product name.
+#: templates/change-order.php:361
+#, php-format
+msgid "Quantity of %s"
+msgstr ""
+
+#: templates/change-order.php:374
+msgid "Set a quantity to 0 to cancel that item."
+msgstr ""
+
+#: templates/change-order.php:377
+msgid "Review changes"
+msgstr ""
+
+#: templates/change-order.php:404
+msgid "Phone"
+msgstr ""
+
+#: templates/change-order.php:431
+msgid "The email address of the order can't be changed online."
+msgstr ""
+
+#: templates/change-order.php:434
+msgid "Save address"
+msgstr ""
+
+#: templates/change-order.php:445
+msgid "Notes about your order, for example delivery instructions"
+msgstr ""
+
+#: templates/change-order.php:449
+msgid "Save note"
+msgstr ""
+
+#: templates/change-order.php:482
+msgid "Why do you want to cancel?"
+msgstr ""
+
+#: templates/change-order.php:484
+msgid "required"
+msgstr ""
+
+#: templates/change-order.php:488
+msgid "Choose a reason…"
+msgstr ""
+
+#: templates/change-order.php:497
+msgid "Anything you want to tell us (optional)"
+msgstr ""
+
+#: templates/change-order.php:511
+msgid "All good, no changes needed"
+msgstr ""
+
+#: templates/change-order.php:512
+msgid "We can then prepare your order straight away."
+msgstr ""
+
+#. translators: %s: order number.
+#: templates/emails/block/wpdevart-ceo-admin-manual-refund.php:25
+#, php-format
+msgid "Refund order #%s by hand"
+msgstr ""
+
+#. translators: %s: order number.
+#: templates/emails/block/wpdevart-ceo-admin-new-request.php:25
+#, php-format
+msgid "New request for order #%s"
+msgstr ""
+
+#. translators: %s: order number.
+#: templates/emails/block/wpdevart-ceo-admin-order-changed.php:25
+#, php-format
+msgid "Order #%s was changed by the customer"
+msgstr ""
+
+#. translators: %s: order number.
+#: templates/emails/block/wpdevart-ceo-order-cancelled.php:25
+#, php-format
+msgid "Your order #%s has been cancelled"
+msgstr ""
+
+#. translators: %s: customer first name.
+#: templates/emails/block/wpdevart-ceo-order-cancelled.php:32
+#: templates/emails/block/wpdevart-ceo-order-changed.php:32
+#: templates/emails/block/wpdevart-ceo-request-declined.php:32
+#: templates/emails/block/wpdevart-ceo-request-received.php:32
+#: templates/emails/plain/wpdevart-ceo-email.php:30
+#: templates/emails/wpdevart-ceo-email.php:30
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#. translators: %s: order number.
+#: templates/emails/block/wpdevart-ceo-order-changed.php:25
+#, php-format
+msgid "Changes to your order #%s"
+msgstr ""
+
+#. translators: %s: order number.
+#: templates/emails/block/wpdevart-ceo-request-declined.php:25
+#, php-format
+msgid "About your request for order #%s"
+msgstr ""
+
+#. translators: %s: order number.
+#: templates/emails/block/wpdevart-ceo-request-received.php:25
+#, php-format
+msgid "We received your request for order #%s"
+msgstr ""
+
+#: templates/order-actions.php:21
+msgid "Change or cancel this order"
+msgstr ""
+
+#: templates/order-actions.php:27
+msgid "Your request to cancel this order is waiting for the store."
+msgstr ""
+
+#: templates/order-actions.php:28
+msgid "Your change request is waiting for the store."
+msgstr ""
+
+#: templates/order-actions.php:31
+msgid "View or withdraw it"
+msgstr ""
+
+#: wpdevart-cancel-edit-orders-for-woocommerce.php:180
+msgid "WpDevArt: Cancel & Edit Orders for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+
+#: assets/js/wpdevart-ceo-block-editor.js:41
+msgid "Leave empty to use the order of the page (thank-you and order pages, or a page whose link holds the order key), otherwise the customer's latest order that can still be changed."
+msgstr ""
+
+#: assets/js/wpdevart-ceo-block-editor.js:70
+msgid "You can change or cancel this order for 45 min."
+msgstr ""
+
+#: assets/js/wpdevart-ceo-block-editor.js:81
+msgid "Sample. Customers see this only for their own order, while it can still be changed."
+msgstr ""

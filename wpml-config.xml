@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	WPML / Polylang configuration for WpDevArt: Cancel & Edit Orders for WooCommerce.
+
+	The "no changes" and "no cancellation" product switches are copied to
+	translations, so every language follows the same rules. The button labels,
+	messages and cancellation reasons of the settings, and the subject, heading
+	and additional content of the plugin's emails (WooCommerce › Settings ›
+	Emails), are exposed under WPML > String Translation (admin texts).
+-->
+<wpml-config>
+	<custom-fields>
+		<custom-field action="copy">_wpdevart_ceo_no_change</custom-field>
+		<custom-field action="copy">_wpdevart_ceo_no_cancel</custom-field>
+	</custom-fields>
+	<admin-texts>
+		<key name="wpdevart_ceo_settings">
+			<key name="label_change" />
+			<key name="label_cancel" />
+			<key name="msg_window" />
+			<key name="msg_closed" />
+			<key name="msg_contact" />
+			<key name="msg_request_sent" />
+			<key name="msg_cancelled" />
+			<key name="msg_changed" />
+			<key name="msg_pay" />
+			<key name="msg_all_good" />
+			<key name="reasons" />
+		</key>
+		<key name="woocommerce_wpdevart_ceo_order_changed_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="subject_pay" />
+			<key name="heading_pay" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_wpdevart_ceo_order_cancelled_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_wpdevart_ceo_request_received_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_wpdevart_ceo_request_declined_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_wpdevart_ceo_admin_order_changed_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_wpdevart_ceo_admin_new_request_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="additional_content" />
+		</key>
+		<key name="woocommerce_wpdevart_ceo_admin_manual_refund_settings">
+			<key name="subject" />
+			<key name="heading" />
+			<key name="additional_content" />
+		</key>
+	</admin-texts>
+</wpml-config>

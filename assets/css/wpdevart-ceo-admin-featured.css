@@ -1,0 +1,237 @@
+/*
+ * WpDevArt: Request a Quote & Quote-to-Order for WooCommerce
+ * Featured Themes / Featured Plugins admin pages.
+ * Shared card grid with hover description overlay.
+ */
+
+.wpdevart-ceo-ftm {
+	margin: 10px 20px 0 2px;
+}
+
+.wpdevart-ceo-ftm__title {
+	font-size: 23px;
+	font-weight: 400;
+	padding: 9px 0 4px;
+	line-height: 1.3;
+	margin-bottom: 15px;
+}
+
+.wpdevart-ceo-ftm__card {
+	float: left;
+	margin: 0 4% 4% 0;
+	position: relative;
+	width: 30.6%;
+	border: 1px solid #dcdcde;
+	box-shadow: 0 1px 1px -1px rgba(0, 0, 0, 0.1);
+	box-sizing: border-box;
+}
+
+/* Keyboard focus on the card's button shows what hover shows. */
+.wpdevart-ceo-ftm__card:hover,
+.wpdevart-ceo-ftm__card:focus-within {
+	background: #fff;
+}
+
+.wpdevart-ceo-ftm__card:hover img,
+.wpdevart-ceo-ftm__card:focus-within img {
+	opacity: 0.4;
+}
+
+.wpdevart-ceo-ftm__card:nth-child(3n) {
+	margin-right: 0;
+}
+
+.wpdevart-ceo-ftm__img {
+	display: block;
+	overflow: hidden;
+	position: relative;
+	-webkit-backface-visibility: hidden;
+	padding-top: 66.66666%;
+}
+
+.wpdevart-ceo-ftm__img img {
+	height: auto;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+}
+
+.wpdevart-ceo-ftm__desc {
+	opacity: 0;
+	position: absolute;
+	top: 25%;
+	right: 20%;
+	left: 18%;
+	width: 60%;
+	background: rgba(0, 0, 0, 0.7);
+	color: #fff;
+	font-size: 13px;
+	text-shadow: 0 1px 0 rgba(0, 0, 0, 0.6);
+	-webkit-font-smoothing: antialiased;
+	font-weight: 600;
+	padding: 15px 12px;
+	text-align: center;
+	border-radius: 3px;
+	border: none;
+	transition: opacity 0.1s ease-in-out;
+}
+
+.wpdevart-ceo-ftm__card:hover .wpdevart-ceo-ftm__desc,
+.wpdevart-ceo-ftm__card:focus-within .wpdevart-ceo-ftm__desc {
+	opacity: 1;
+}
+
+.wpdevart-ceo-ftm__namebar {
+	position: relative;
+}
+
+.wpdevart-ceo-ftm__name {
+	font-size: 15px;
+	font-weight: 600;
+	height: 18px;
+	margin: 0;
+	padding: 15px;
+	box-shadow: inset 0 1px 0 rgba(0, 0, 0, 0.1);
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	background: rgba(255, 255, 255, 0.65);
+}
+
+.wpdevart-ceo-ftm__actions {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	right: 0;
+	padding: 9px 15px;
+	box-shadow: inset 0 1px 0 rgba(0, 0, 0, 0.1);
+}
+
+.wpdevart-ceo-ftm__footer {
+	clear: both;
+	text-align: center;
+	padding: 10px 0 30px;
+}
+
+@media only screen and (min-width: 1640px) {
+	.wpdevart-ceo-ftm__card {
+		width: 22.7%;
+		margin: 0 3% 3% 0;
+	}
+
+	.wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(3n) {
+		margin-right: 3%;
+	}
+
+	.wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(4n) {
+		margin-right: 0;
+	}
+}
+
+@media only screen and (min-width: 2000px) {
+	.wpdevart-ceo-ftm__card {
+		width: 17.6%;
+		margin: 0 3% 3% 0;
+	}
+
+	.wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(3n),
+	.wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(4n) {
+		margin-right: 3%;
+	}
+
+	.wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(5n) {
+		margin-right: 0;
+	}
+}
+
+@media only screen and (max-width: 1120px) {
+	.wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(2n) {
+		margin-right: 0;
+	}
+
+	.wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(odd) {
+		margin-right: 5%;
+	}
+
+	.wpdevart-ceo-ftm__card {
+		width: 47.5%;
+		margin-right: 0;
+	}
+}
+
+@media only screen and (max-width: 640px) {
+	.wpdevart-ceo-ftm__card {
+		width: 100%;
+		margin-right: 0;
+	}
+}
+
+/* Right-to-left languages: the cards float from the right, and the gaps
+   and the name bar's button move to the other side. */
+.rtl .wpdevart-ceo-ftm__card {
+	float: right;
+	margin: 0 0 4% 4%;
+}
+
+.rtl .wpdevart-ceo-ftm__card:nth-child(3n) {
+	margin-left: 0;
+}
+
+.rtl .wpdevart-ceo-ftm__actions {
+	right: auto;
+	left: 0;
+}
+
+@media only screen and (min-width: 1640px) {
+	.rtl .wpdevart-ceo-ftm__card {
+		margin: 0 0 3% 3%;
+	}
+
+	.rtl .wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(3n) {
+		margin-right: 0;
+		margin-left: 3%;
+	}
+
+	.rtl .wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(4n) {
+		margin-left: 0;
+	}
+}
+
+@media only screen and (min-width: 2000px) {
+	.rtl .wpdevart-ceo-ftm__card {
+		margin: 0 0 3% 3%;
+	}
+
+	.rtl .wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(3n),
+	.rtl .wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(4n) {
+		margin-right: 0;
+		margin-left: 3%;
+	}
+
+	.rtl .wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(5n) {
+		margin-left: 0;
+	}
+}
+
+@media only screen and (max-width: 1120px) {
+	.rtl .wpdevart-ceo-ftm__card {
+		margin-left: 0;
+	}
+
+	.rtl .wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(odd) {
+		margin-right: 0;
+		margin-left: 5%;
+	}
+
+	.rtl .wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(2n) {
+		margin-left: 0;
+	}
+}
+
+@media only screen and (max-width: 640px) {
+	.rtl .wpdevart-ceo-ftm__card,
+	.rtl .wpdevart-ceo-ftm__grid .wpdevart-ceo-ftm__card:nth-child(odd) {
+		margin-left: 0;
+	}
+}

@@ -1,0 +1,234 @@
+/*
+ * WpDevArt: Cancel & Edit Orders for WooCommerce
+ * Order screens: the Changes column, the order box and the Requests screen.
+ */
+
+.column-wpdevart_ceo {
+	width: 16ch;
+}
+
+.wpdevart-ceo-badge {
+	display: inline-block;
+	margin: 0 4px 4px 0;
+	padding: 2px 8px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	color: #3c434a;
+	font-size: 12px;
+	line-height: 1.6;
+	white-space: nowrap;
+}
+
+.wpdevart-ceo-badge--open {
+	background: #e7f5ea;
+	color: #1d6b31;
+}
+
+.wpdevart-ceo-badge--warn {
+	background: #fcf3dc;
+	color: #7a5600;
+}
+
+.wpdevart-ceo-badge--error {
+	background: #fcebea;
+	color: #a7262a;
+}
+
+.wpdevart-ceo-badge--info {
+	background: #e9f1fb;
+	color: #1f4f82;
+}
+
+/* Order box */
+
+.wpdevart-ceo-orderbox p {
+	margin: 0 0 10px;
+}
+
+.wpdevart-ceo-orderbox__buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.wpdevart-ceo-orderbox__buttons .button {
+	margin: 0;
+}
+
+.wpdevart-ceo-orderbox__manual {
+	margin: 0 0 10px;
+	padding: 8px 10px;
+	border-left: 4px solid #d63638;
+	background: #fcf0f1;
+}
+
+.wpdevart-ceo-orderbox__children {
+	margin: 0 0 10px;
+}
+
+.wpdevart-ceo-orderbox__children li {
+	margin: 0 0 6px;
+}
+
+a.wpdevart-ceo-orderbox__danger,
+a.wpdevart-ceo-orderbox__danger:hover {
+	color: #b32d2e;
+}
+
+/* Requests screen */
+
+.wpdevart-ceo-requests__table td,
+.wpdevart-ceo-requests__table th {
+	vertical-align: top;
+}
+
+.wpdevart-ceo-requests__table tr.is-focus td,
+.wpdevart-ceo-requests__table tr.is-focus th {
+	background: #fff8e5;
+}
+
+.wpdevart-ceo-requests__decide details {
+	margin-top: 6px;
+}
+
+.wpdevart-ceo-requests__decide summary {
+	cursor: pointer;
+	color: #2271b1;
+}
+
+.wpdevart-ceo-requests__decide label {
+	display: block;
+	margin: 6px 0 2px;
+}
+
+.wpdevart-ceo-requests__decide textarea {
+	width: 100%;
+	max-width: 280px;
+	margin-bottom: 6px;
+}
+
+.wpdevart-ceo-requests {
+	padding: 20px 24px;
+}
+
+.wpdevart-ceo-requests__empty {
+	max-width: 520px;
+	margin: 0 auto;
+	padding: 28px 0 32px;
+	text-align: center;
+}
+
+.wpdevart-ceo-requests__empty-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	margin-bottom: 12px;
+	border-radius: 50%;
+	background: #e7f5ee;
+	color: var(--wpdevart-ceo-a-success, #0f834d);
+}
+
+.wpdevart-ceo-requests__empty-icon svg {
+	width: 26px;
+	height: 26px;
+}
+
+.wpdevart-ceo-requests__empty-title {
+	margin: 0 0 6px;
+	font-size: 16px;
+	font-weight: 600;
+	color: var(--wpdevart-ceo-a-ink, #1e2430);
+}
+
+.wpdevart-ceo-requests__empty-text {
+	margin: 0;
+	font-size: 13px;
+	line-height: 1.6;
+	color: var(--wpdevart-ceo-a-muted, #6b7482);
+}
+
+.wpdevart-ceo-requests__bulk {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	margin: 0 0 12px;
+}
+
+/* Phones: each request reads as a card, its checkbox on the left and every
+   value under its column name. */
+@media screen and (max-width: 782px) {
+	.wpdevart-ceo-requests {
+		padding: 16px;
+	}
+
+	.wpdevart-ceo-requests__bulk select {
+		flex: 1;
+		min-width: 0;
+	}
+
+	.wpdevart-ceo-requests__table,
+	.wpdevart-ceo-requests__table thead,
+	.wpdevart-ceo-requests__table tbody,
+	.wpdevart-ceo-requests__table tr,
+	.wpdevart-ceo-requests__table th,
+	.wpdevart-ceo-requests__table td {
+		display: block;
+		box-sizing: border-box;
+		width: 100%;
+	}
+
+	.wpdevart-ceo-requests__table thead th {
+		display: none;
+	}
+
+	.wpdevart-ceo-requests__table thead td.check-column {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		width: 100%;
+		padding: 10px 12px;
+	}
+
+	.wpdevart-ceo-requests__table thead td.check-column::after {
+		content: attr(data-title);
+		color: #646970;
+	}
+
+	.wpdevart-ceo-requests__table thead td.check-column input,
+	.wpdevart-ceo-requests__table tbody th.check-column input {
+		margin: 0;
+	}
+
+	.wpdevart-ceo-requests__table tbody tr {
+		position: relative;
+		padding: 10px 12px 12px 44px;
+		border-top: 1px solid #dcdcde;
+	}
+
+	.wpdevart-ceo-requests__table tbody th.check-column {
+		position: absolute;
+		top: 14px;
+		left: 12px;
+		width: auto;
+		padding: 0;
+	}
+
+	.wpdevart-ceo-requests__table tbody td {
+		padding: 6px 0;
+		word-wrap: break-word;
+	}
+
+	.wpdevart-ceo-requests__table tbody td[data-title]::before {
+		content: attr(data-title);
+		display: block;
+		margin-bottom: 2px;
+		color: #646970;
+		font-size: 12px;
+	}
+
+	.wpdevart-ceo-requests__decide textarea {
+		max-width: 100%;
+	}
+}

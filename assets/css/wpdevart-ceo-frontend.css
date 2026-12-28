@@ -1,0 +1,195 @@
+/*
+ * WpDevArt: Cancel & Edit Orders for WooCommerce — storefront.
+ * Inherits the theme's fonts, colours and buttons; only spacing and borders here.
+ */
+
+/* My Account › Orders: WooCommerce prints the action buttons right next to
+   each other and its classic stylesheet sets their margin to 0, so on many
+   classic themes View, Change order, Cancel order and Pay touched. The same
+   space on both sides keeps them apart whether the theme lines them up left,
+   right or stacked; the bottom margin is left alone, so block themes keep
+   WooCommerce's own 1em between stacked buttons. */
+table.woocommerce-orders-table td.woocommerce-orders-table__cell-order-actions a.button {
+	margin-top: 6px;
+	margin-right: 3px;
+	margin-left: 3px;
+}
+
+.wpdevart-ceo-box,
+.wpdevart-ceo-section {
+	margin: 0 0 1.5em;
+	padding: 1em 1.25em;
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	border-radius: 6px;
+}
+
+.wpdevart-ceo-box p,
+.wpdevart-ceo-section p {
+	margin: 0 0 0.75em;
+}
+
+.wpdevart-ceo-box p:last-child,
+.wpdevart-ceo-section p:last-child {
+	margin-bottom: 0;
+}
+
+.wpdevart-ceo-box__time {
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+}
+
+.wpdevart-ceo-box__icon {
+	display: inline-flex;
+	flex: 0 0 auto;
+	width: 1.25em;
+	height: 1.25em;
+}
+
+.wpdevart-ceo-box__icon svg {
+	width: 100%;
+	height: 100%;
+}
+
+.wpdevart-ceo-box__buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5em;
+}
+
+.wpdevart-ceo-box__buttons .button {
+	margin: 0;
+}
+
+/* Themes that underline content links (Astra and others) leave buttons alone. */
+.wpdevart-ceo-box .button,
+.wpdevart-ceo-page .button {
+	text-decoration: none;
+}
+
+.wpdevart-ceo-page__head {
+	margin: 0 0 1.25em;
+}
+
+.wpdevart-ceo-page__title {
+	margin: 0 0 0.25em;
+}
+
+.wpdevart-ceo-page__meta {
+	margin: 0 0 0.5em;
+	opacity: 0.8;
+}
+
+.wpdevart-ceo-page__test {
+	margin: 0 0 1.25em;
+	padding: 0.6em 1em;
+	border-inline-start: 4px solid #dba617;
+	background: rgba(219, 166, 23, 0.1);
+}
+
+.wpdevart-ceo-section > summary {
+	cursor: pointer;
+	list-style: revert;
+}
+
+.wpdevart-ceo-section > summary h3 {
+	display: inline;
+	margin: 0;
+	font-size: 1.1em;
+}
+
+details.wpdevart-ceo-section[open] > summary {
+	margin-bottom: 1em;
+}
+
+.wpdevart-ceo-items {
+	width: 100%;
+	margin: 0 0 1em;
+}
+
+.wpdevart-ceo-items th,
+.wpdevart-ceo-items td {
+	vertical-align: middle;
+}
+
+.wpdevart-ceo-items .qty {
+	width: 5em;
+	max-width: 100%;
+}
+
+.wpdevart-ceo-items select {
+	max-width: 100%;
+}
+
+.wpdevart-ceo-items__note,
+.wpdevart-ceo-hint {
+	display: block;
+	font-size: 0.875em;
+	font-weight: normal;
+	opacity: 0.75;
+}
+
+.wpdevart-ceo-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75em;
+}
+
+.wpdevart-ceo-preview__list {
+	margin: 0 0 1em;
+	margin-inline-start: 1.25em;
+}
+
+.wpdevart-ceo-preview__money {
+	font-weight: 600;
+}
+
+.wpdevart-ceo-section--pay,
+.wpdevart-ceo-box__pay {
+	border-color: #dba617;
+}
+
+/* A block theme's own button style (wp-element-button) keeps its colours. */
+.wpdevart-ceo-section--cancel > summary h3,
+.wpdevart-ceo-button--cancel:not(.wp-element-button) {
+	color: #b32d2e;
+}
+
+.wpdevart-ceo-allgood {
+	margin: 0 0 1.5em;
+}
+
+.wpdevart-ceo-allgood .wpdevart-ceo-hint {
+	display: inline-block;
+	margin-inline-start: 0.5em;
+}
+
+.wpdevart-ceo-address .woocommerce-address-fields__field-wrapper::after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+@media (max-width: 600px) {
+	.wpdevart-ceo-items thead {
+		display: none;
+	}
+
+	/* The padding stays inside the width (themes without border-box). */
+	.wpdevart-ceo-items tr,
+	.wpdevart-ceo-items th,
+	.wpdevart-ceo-items td {
+		display: block;
+		box-sizing: border-box;
+		width: 100%;
+	}
+
+	/* The head row is hidden: each cell says what it holds. */
+	.wpdevart-ceo-items td[data-title]::before {
+		content: attr(data-title);
+		display: block;
+		font-size: 0.875em;
+		opacity: 0.75;
+	}
+}
